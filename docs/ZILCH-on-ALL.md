@@ -98,7 +98,7 @@ listings will show other dates, and your own system messages may appear.
   restart. Start it with `cd ~/itsnew && ./start` if it isn't running.
 - You need two windows:
   - the **console**, the terminal where `./start` runs. You only use it to
-    mount a tape: **Ctrl-\\** stops the emulator and shows `KLH10>`, and
+    mount a tape: **Ctrl-\\** (German keyboard: Ctrl-AltGr-\\) stops the emulator and shows `KLH10>`, and
     `continue` lets ITS run on (see [TAPES.md](TAPES.md));
   - the **ITS terminal**: `TERM=vt100 telnet 192.168.1.100` (80x25), where you type everything else.
 - Notation:

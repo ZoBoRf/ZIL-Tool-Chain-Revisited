@@ -27,6 +27,35 @@ instruction in Muddle, and the fix is a pull request to PDP-10/its.
 > these documents. The author suggested the ideas and the sequence of
 > steps to the AI and checked the results.
 
+## What you find here
+
+- **Why, and the first attempt** ([sections 1–2](#1-motivation)): what
+  was still missing in 2022, and how ITS in Docker with Muddle 55 got
+  the chain running except for `GC-DUMP`.
+- **The problems** ([section 3](#3-the-problems-muddle-by-muddle)):
+  what Muddle 54, 55 and 56 each lack or get wrong for Infocom's
+  programs, and how the driver files make up for it.
+- **The Muddle fix** ([section 4](#4-the-fix-gc-dump-and-gc-read-on-the-ks10),
+  [docs/PR-muddle-gcdump.md](docs/PR-muddle-gcdump.md)): why `GC-DUMP`
+  and `GC-READ` fail on a KS10/KL10, the one-instruction fix in all three
+  Muddles, and the pull request to PDP-10/its ([patches/its/](patches/its/)).
+- **Setting up ITS** ([section 5](#5-setup-its-new-its-with-the-patches)):
+  building ITS with the patches, networking, and what went wrong on the
+  way.
+- **Tapes** ([section 6](#6-moving-files-magtapes), [docs/TAPES.md](docs/TAPES.md)):
+  moving files between the host and ITS with DUMP and `itstar`.
+- **The tool chain by hand** ([section 7](#7-zilch-zap-and-zip-on-all-three-muddles),
+  [docs/ZILCH-on-ALL.md](docs/ZILCH-on-ALL.md)): ZILCH, ZAP and ZIP
+  on each Muddle, from a ready-made tape, with every command and its
+  real output.
+- **Zork II played to the end** ([section 8](#8-zork-ii-played-to-400-points),
+  [docs/WALKTHROUGH-Zork2-MDL55.md](docs/WALKTHROUGH-Zork2-MDL55.md)):
+  400 of 400 points on Muddle 55, with the full session log.
+- **What is still open** ([section 9](#9-what-is-still-open)).
+- **Getting around on ITS** ([docs/USING-ITS.md](docs/USING-ITS.md)):
+  introductions to ITS and DDT, the author's login file, and an `st`
+  terminal whose cursor keys work in ITS Emacs.
+
 ## Results
 
 | | Muddle 55 (`:mud55`) | Muddle 56 (`:mdl`) | Muddle 54 (`:mudsav;mud54`) |
@@ -70,7 +99,8 @@ the same way.
 8. [Zork II played to 400 points](#8-zork-ii-played-to-400-points)
 9. [What is still open](#9-what-is-still-open)
 10. [Repository layout](#10-repository-layout)
-11. [Credits and sources](#11-credits-and-sources)
+11. [Using ITS and DDT: references and terminal setup](#11-using-its-and-ddt-references-and-terminal-setup)
+12. [Credits and sources](#12-credits-and-sources)
 
 ---
 
@@ -319,7 +349,12 @@ TERM=vt100 telnet 192.168.1.100   # in a second terminal: your ITS terminal (80x
 
 Log in with `:login NAME`. In the console window, **Ctrl-\\** stops the
 emulator and gives the `KLH10>` prompt (used for mounting tapes);
-`continue` lets ITS run on.
+`continue` lets ITS run on. On a German keyboard, where `\` is AltGr+ß,
+press **Ctrl-AltGr-\\** (Ctrl+AltGr+ß).
+
+New to ITS and DDT? See [docs/USING-ITS.md](docs/USING-ITS.md) for
+introductions, and for a terminal setup with working cursor keys in
+Emacs.
 
 ### 5.4 Things we ran into
 
@@ -499,15 +534,32 @@ read-only window on it.
 | [docs/ZILCH-on-ALL.md](docs/ZILCH-on-ALL.md) | ZILCH → ZAP → ZIP by hand on Muddle 55, 56 and 54, with all output |
 | [docs/WALKTHROUGH-Zork2-MDL55.md](docs/WALKTHROUGH-Zork2-MDL55.md) | Zork II built and played to 400 points on Muddle 55 |
 | [docs/WALKTHROUGH-Zork2-MDL55-LOG.md](docs/WALKTHROUGH-Zork2-MDL55-LOG.md) | The complete terminal output of that session |
+| [docs/USING-ITS.md](docs/USING-ITS.md) | References for ITS and DDT, the login file, `st` with cursor keys for Emacs |
 | [docs/TOOLCHAIN-Docker.md](docs/TOOLCHAIN-Docker.md) | The first attempt: automated chain in Docker, all tests of the GC-DUMP hunt |
 | [patches/its/](patches/its/) | The three commits for PDP-10/its (`git am`) |
 | [config/dskdmp.ini](config/dskdmp.ini) | KLH10 configuration of ITS-New (tun networking, Chaosnet) |
+| [config/rob.login](config/rob.login) | The author's ITS login file (`ROB; ROB LOGIN`) |
+| [config/st-cursor-keys.diff](config/st-cursor-keys.diff) | `st` 0.8.2: cursor keys send `^P ^N ^B ^F` for ITS Emacs |
 | [tapes/](tapes/) | `zil55.tape`, `zil56.tape`, `zil54.tape`: sources and drivers per Muddle |
 | [tapes/src/](tapes/src/) | The tapes' contents as host files (`itstar -cf ../zil56.tape z56` rebuilds one) |
 | [logs/zilch-on-all/](logs/zilch-on-all/) | Unabridged recordings of every step of ZILCH-on-ALL |
 | [tools/zplay/](tools/zplay/) | `zk`, `watch.sh`, `retry.sh`, `make-log.py`: the tmux session helpers of the walkthrough |
 
-## 11. Credits and sources
+## 11. Using ITS and DDT: references and terminal setup
+
+New to ITS? **[docs/USING-ITS.md](docs/USING-ITS.md)** collects:
+
+- **Introductions:** the [Obsolescence Guaranteed](https://obsolescenceguaranteed.blogspot.com/)
+  blog, the [DDT cheat sheet for Unix users](https://github.com/PDP-10/its/blob/master/doc/DDT.md),
+  and a [PiDP-10 group answer](https://groups.google.com/g/pidp-10/c/mUAUlmt7xPw/m/rV7mn77bAAAJ)
+  on listing files and all directories (`:print dsk:m.f.d. (file)`).
+- **Directories and disk space:** `:PRUFD`, `:LISTF`, `:DSKUSE` and
+  `:PEEK` (then `d`).
+- **The author's login file** (`:tctyp aaa page=25 width=79 scroll`).
+- **An `st` terminal whose cursor keys send `^P ^N ^B ^F`,** so that they
+  work in ITS Emacs.
+
+## 12. Credits and sources
 
 - **Infocom's sources:** ZILCH, ZAP, ZIP and their libraries from
   [PDP-10/zil](https://github.com/PDP-10/zil); Zork II r22

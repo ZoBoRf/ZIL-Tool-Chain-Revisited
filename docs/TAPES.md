@@ -26,7 +26,8 @@ mkdir -p ~/itsnew/tapes
 
 **1. Mount a new, empty tape.** In the `./start` terminal (the ITS console):
 
-- Press **Ctrl-\\**. The emulator stops and shows `KLH10>`.
+- Press **Ctrl-\\**. The emulator stops and shows `KLH10>`. (On a German
+  keyboard: **Ctrl-AltGr-\\**, i.e. Ctrl+AltGr+ß.)
 - Type:
 
   ```
