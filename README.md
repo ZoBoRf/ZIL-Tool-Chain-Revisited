@@ -17,7 +17,7 @@ In 2022 the chain only ran with edited sources and with text files in
 place of `GC-DUMP`. The ToDo list at the end of that write-up asked:
 *"Perhaps somebody can repair the `GC-SAVE` and `GC-READ` stuff in
 current ITS muddle?"* That has now been done. The cause was a single
-instruction in Muddle, and the fix is a pull request to PDP-10/its.
+instruction in Muddle, and the fix is [pull request #2406](https://github.com/PDP-10/its/pull/2406) to PDP-10/its.
 
 > **Note on authorship:** most of this work was done by **Claude Opus 5.5**
 > (Anthropic's AI model, working in Claude Code). That includes the
@@ -38,7 +38,7 @@ instruction in Muddle, and the fix is a pull request to PDP-10/its.
 - **The Muddle fix** ([section 4](#4-the-fix-gc-dump-and-gc-read-on-the-ks10),
   [docs/PR-muddle-gcdump.md](docs/PR-muddle-gcdump.md)): why `GC-DUMP`
   and `GC-READ` fail on a KS10/KL10, the one-instruction fix in all three
-  Muddles, and the pull request to PDP-10/its ([patches/its/](patches/its/)).
+  Muddles, and [pull request #2406](https://github.com/PDP-10/its/pull/2406) to PDP-10/its ([patches/its/](patches/its/)).
 - **Setting up ITS** ([section 5](#5-setup-its-new-its-with-the-patches)):
   building ITS with the patches, networking, and what went wrong on the
   way.
@@ -282,7 +282,7 @@ The full analysis, the tests (binary comparison of the rebuilt Muddles,
 round trips of every object type, the whole Zork II chain) and the PR
 text: **[docs/PR-muddle-gcdump.md](docs/PR-muddle-gcdump.md)**.
 
-- **Pull request to PDP-10/its:** *(link follows)*
+- **Pull request to PDP-10/its:** [PDP-10/its#2406](https://github.com/PDP-10/its/pull/2406)
 - **Branch:** `muddle-gcdump-mpva`, three commits on PDP-10/its master
   f2d00b8.
 - **The commits as patch files:** [patches/its/](patches/its/)
@@ -509,7 +509,7 @@ read-only window on it.
 
 ## 9. What is still open
 
-- **The pull request** to PDP-10/its has to be reviewed and merged.
+- **The pull request** [PDP-10/its#2406](https://github.com/PDP-10/its/pull/2406) has to be reviewed and merged.
 - **Untested on a real KA10 or the KA10/KL10 emulators.** By the ITS
   code the fix is a no-op on a KA10 and needed on a KL10.
 - **`PURIFY` was not tested.** It should be fixed too, but nothing here
@@ -549,7 +549,7 @@ read-only window on it.
 |---|---|
 | [README.md](README.md) | This document |
 | [LICENSE](LICENSE) | MIT License (scope: [section 13](#13-license)) |
-| [docs/PR-muddle-gcdump.md](docs/PR-muddle-gcdump.md) | The GC-DUMP fix: cause, fix, tests (the pull request text) |
+| [docs/PR-muddle-gcdump.md](docs/PR-muddle-gcdump.md) | The GC-DUMP fix: cause, fix, tests (the text of [PDP-10/its#2406](https://github.com/PDP-10/its/pull/2406)) |
 | [docs/TAPES.md](docs/TAPES.md) | Magtapes with the native ITS: back up, load, change tapes |
 | [docs/ZILCH-on-ALL.md](docs/ZILCH-on-ALL.md) | ZILCH → ZAP → ZIP by hand on Muddle 55, 56 and 54, with all output |
 | [docs/WALKTHROUGH-Zork2-MDL55.md](docs/WALKTHROUGH-Zork2-MDL55.md) | Zork II built and played to 400 points on Muddle 55 |

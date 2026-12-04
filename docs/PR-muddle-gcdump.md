@@ -1,3 +1,5 @@
+> Pull request: [PDP-10/its#2406](https://github.com/PDP-10/its/pull/2406)
+
 Muddle 54/55/56: fix GC-DUMP/GC-READ (and PURIFY) on the KL10 and KS10
 
 ## Summary
