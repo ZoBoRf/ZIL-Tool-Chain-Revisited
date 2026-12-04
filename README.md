@@ -101,6 +101,7 @@ the same way.
 10. [Repository layout](#10-repository-layout)
 11. [Using ITS and DDT: references and terminal setup](#11-using-its-and-ddt-references-and-terminal-setup)
 12. [Credits and sources](#12-credits-and-sources)
+13. [License](#13-license)
 
 ---
 
@@ -529,6 +530,7 @@ read-only window on it.
 | Path | What |
 |---|---|
 | [README.md](README.md) | This document |
+| [LICENSE](LICENSE) | MIT License (scope: [section 13](#13-license)) |
 | [docs/PR-muddle-gcdump.md](docs/PR-muddle-gcdump.md) | The GC-DUMP fix: cause, fix, tests (the pull request text) |
 | [docs/TAPES.md](docs/TAPES.md) | Magtapes with the native ITS: back up, load, change tapes |
 | [docs/ZILCH-on-ALL.md](docs/ZILCH-on-ALL.md) | ZILCH → ZAP → ZIP by hand on Muddle 55, 56 and 54, with all output |
@@ -580,3 +582,20 @@ New to ITS? **[docs/USING-ITS.md](docs/USING-ITS.md)** collects:
   the analysis, the Muddle patches, the scripts and these documents. The
   author contributed the ideas and the order of the steps (see the note
   at the top).
+
+## 13. License
+
+The author's own work in this repository is under the
+[MIT License](LICENSE): the documents, the driver files (`RZILCH MUD`,
+`RZAP MUD`, `RZIP MUD`), the scripts in [tools/](tools/), the logs and the
+configuration files.
+
+Files from others keep their original terms. That includes:
+
+- **Infocom's sources** on the tapes and in [tapes/src/](tapes/src/):
+  Zork II, ZILCH, ZSTR, ZAP, ZOPS, ZIP, GETSTR, CRUFTY.
+- **`ITSPKG URS234`** and **`SORT MUD`** (SORTEX).
+- **The patches to PDP-10/its** in [patches/its/](patches/its/): they
+  change files of PDP-10/its and fall under its license terms.
+- **The `st` change** in [config/st-cursor-keys.diff](config/st-cursor-keys.diff):
+  `st` has its own MIT license.
