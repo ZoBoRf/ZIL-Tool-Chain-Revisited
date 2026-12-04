@@ -512,8 +512,26 @@ read-only window on it.
 - **The pull request** to PDP-10/its has to be reviewed and merged.
 - **Untested on a real KA10 or the KA10/KL10 emulators.** By the ITS
   code the fix is a no-op on a KA10 and needed on a KL10.
-- **`PURIFY`** uses the same code path and should be fixed too; it was
-  not tested separately.
+- **`PURIFY` was not tested.** It should be fixed too, but nothing here
+  depends on it:
+  - **What it is:** `<PURIFY obj ...>` is a Muddle SUBR. It moves
+    objects into pure (read-only, shareable) storage that the garbage
+    collector then ignores. After a save, other jobs can share these
+    pages. Its typical use is building libraries and save files.
+  - **Why it is affected:** like `GC-DUMP`, it runs a mini-GC that writes
+    into pages Muddle has mapped read-only. Muddle sets the flag
+    `NPWRIT` (in `UTILIT`) while it purifies. `GCPWRT` then sends those
+    writes through the same copy-on-write routine `%CWINF` as during
+    `GC-DUMP` (`SKIPN GCDFLG` / `SKIPE NPWRIT`). So on a KL10 or KS10 it
+    had the same bug, and the `ANDCMI` fixes it in the same place.
+  - **Is it used here?** No. ZILCH, ZAP, ZIP and the drivers never call
+    it. The ITS build doesn't either: the `purify` in `build/*.tcl`,
+    used for the Muddle 55 patch, is a Tcl helper that loads a binary
+    into DDT and dumps it, unrelated to Muddle's `PURIFY`. In
+    PDP-10/its, only `src/lcf/build.cmd` calls `<PURIFY ...>`, and the
+    ITS build doesn't run it.
+  - **Still open:** test `<PURIFY ...>` followed by a save on KLH10, with
+    and without the fix.
 - **Muddle 54, in-memory dumps:** `<GC-DUMP .X <>>` of the 94348-byte
   story still fails with `CANT SHARE INFERIOR PAGE`, and `GC-READ` after
   an in-memory dump of a vector with `PDL-OVERFLOW-BUFFER-EXHAUSTED`. The
