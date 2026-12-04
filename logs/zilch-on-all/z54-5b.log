@@ -1,0 +1,114 @@
+Trying 192.168.1.100...
+Connected to 192.168.1.100.
+Escape character is '^]'.
+DB-ITS
+It's a lovely day to be a turist!
+
+DB ITS.1652. DDT.1549.
+TTY 11
+You're all alone, Fair share = 3%
+Welcome to ITS!
+
+For brief information, type ?
+For a list of colon commands, type :? and press Enter.
+For the full info system, type :INFO and Enter.
+
+Happy hacking!
+:login z54
+
+To see system messages, do ":MSGS<CR>"
+:mudsav;mud54
+MUDDLE 54 IN OPERATION.
+LISTENING-AT-LEVEL 1 PROCESS 1
+<FLOAD "RZIP MUD">$
+
+[LSH-TEST #WORD *000000000010* #WORD *000000000001* #WORD *000000000077* #WORD 
+*500000000000*] ZORK II: The Wizard of Frobozz
+Copyright 1981 by Infocom, Inc.
+All rights reserved.
+ZORK is a trademark of Infocom, Inc.
+Release 42 / Serial number ^@^@^@^@^@^@
+
+Inside the Barrow
+You are inside an ancient barrow hidden deep within a dark forest. The barrow o!
+pens into a narrow tunnel at its southern end. You can see a faint glow at the !
+far end.
+A sword of Elvish workmanship is on the ground.
+A strangely familiar brass lantern is lying on the ground.
+
+>inventory
+You are empty handed.
+>restore
+
+Name: zses2$
+Ok.
+>Beg pardon?
+
+>look
+Foot Bridge
+You are standing on a crude but sturdy wooden foot bridge crossing a deep ravin!
+e. The path runs north and south from here.
+
+>inventory
+You are carrying:  A lamp
+  A sword
+
+>score
+Your score would be 0 (total of 400 points), in 6 moves.
+This score gives you the rank of Beginner.
+
+>$verify
+Verifying game...
+Game correct.
+>quit
+Your score would be 0 (total of 400 points), in 8 moves.
+This score gives you the rank of Beginner.
+Do you wish to leave the game? (Y is affirmative): >y
+:KILL
+*:listf
+
+DB   Z54   
+FREE BLOCKS #0=4858 
+  0   ACTION 1      21 ! 12/3/2026 13:33:40
+  0   ACTION ZIL    25 ! 12/3/2026 07:17:49
+  0   CLOCK  ZIL    1 ! 12/3/2026 07:17:49
+  0   CLOCK. 1      1 ! 12/3/2026 13:32:32
+  0   CRUFTY 1      1 ! 12/3/2026 07:17:49
+  0   CRUFTY ZIL    1 ! 12/3/2026 07:17:49
+  0   DEMONS 1      1 ! 12/3/2026 13:32:54
+  0   DEMONS ZIL    1 ! 12/3/2026 07:17:49
+  0   DUNGEO 1      1 ! 12/3/2026 13:31:43
+  0   DUNGEO ZIL    15 ! 12/3/2026 07:17:49
+  0   GETSTR 1      1 ! 12/3/2026 07:17:49
+  0   GETSTR MUD    1 ! 12/3/2026 07:17:49
+  0   ITSPKG URS234 4 ! 12/3/2026 07:17:49
+  0   MACROS 1      1 ! 12/3/2026 13:32:31
+  0   MACROS ZIL    1 ! 12/3/2026 07:17:49
+  0   MAIN   ZIL    1 ! 12/3/2026 07:17:49
+  0   MAIN.Z 1      1 ! 12/3/2026 13:32:33
+  0   PARSER 1      5 ! 12/3/2026 13:32:36
+  0   PARSER ZIL    6 ! 12/3/2026 07:17:49
+  0   RZAP   MUD    1 ! 12/3/2026 07:17:58
+  0   RZILCH MUD    1 ! 12/3/2026 07:17:49
+  0   RZIP   MUD    1 ! 12/3/2026 07:17:58
+  0   SORT   MUD    1 ! 12/3/2026 07:17:49
+  0   SYNTAX 1      1 ! 12/3/2026 13:32:30
+  0   SYNTAX ZIL    3 ! 12/3/2026 07:17:49
+  0   VERBS  ZIL    10 ! 12/3/2026 07:17:49
+  0   VERBS. 1      9 ! 12/3/2026 13:32:55
+  0   Z2     ZIP    24 ! 12/3/2026 13:44:37
+  0   Z2     ZSYM   3 ! 12/3/2026 13:47:05
+  0   Z2.ZAP 1      1 ! 12/3/2026 13:31:43
+  0   ZAP    MUD    7 ! 12/3/2026 07:17:49
+  0   ZILCH  MUD    15 ! 12/3/2026 07:17:49
+  0   ZIP    MUD    6 ! 12/3/2026 07:17:49
+  0   ZOPS   MUD    1 ! 12/3/2026 07:17:49
+  0   ZORK2  ZIL    1 ! 12/3/2026 07:17:49
+  0   ZORK2D 1      38 ! 12/3/2026 13:36:06
+  0   ZORK2S 1      8 ! 12/3/2026 13:38:31
+  0   ZSAVE. 1      5 ! 12/3/2026 13:47:39
+  0   ZSES2. 1      5 ! 12/3/2026 22:14:55
+  0   ZSTR   MUD    1 ! 12/3/2026 07:17:49
+*:logout
+
+DB ITS 1652  Console 11 Free. 22:16:32

@@ -1,0 +1,77 @@
+#!/bin/bash
+# zk: drive an ITS telnet session in tmux, one step per call.
+#   zk start              open tmux session "zork" (80x25, TERM=vt100 telnet ITS)
+#   zk s TEXT [TIMEOUT]   type TEXT slowly + Return, wait until quiet, show screen
+#   zk t TEXT [TIMEOUT]   type TEXT without Return (Muddle forms end with ESC: use \e)
+#   zk k KEY... [TIMEOUT] send tmux key names (Escape, C-z, Space, Enter)
+#   zk w [TIMEOUT]        just wait until quiet and show screen
+#   zk screen             show screen now
+#   zk stop               kill the session
+# Escapes in TEXT: \e = ESC.  Everything is logged to zplay/session.log.
+# Watch: tmux attach -r -t zork   (or zplay/watch.sh for an st window)
+S=zork
+DIR=$(cd "$(dirname "$0")" && pwd)
+DELAY=${ZK_DELAY:-0.06}
+
+screen() { tmux capture-pane -p -t $S | sed -e :a -e '/^\n*$/{$d;N;ba' -e '}'; }
+
+waitq() {           # wait until screen unchanged for ~1.5 s (max $1 s)
+  local to=${1:-20} prev cur same=0 t=0
+  prev=$(tmux capture-pane -p -t $S)
+  while (( t < to*4 )); do
+    sleep 0.25; t=$((t+1))
+    cur=$(tmux capture-pane -p -t $S)
+    if [[ $cur == "$prev" ]]; then same=$((same+1)); (( same >= 6 )) && break
+    else same=0; prev=$cur; fi
+  done
+  screen
+}
+
+typeslow() {
+  local s=$1 i c
+  s=${s//\\e/$'\e'}
+  for ((i=0; i<${#s}; i++)); do
+    c=${s:i:1}
+    if [[ $c == $'\e' ]]; then tmux send-keys -t $S Escape
+    elif [[ $c == ";" ]]; then tmux send-keys -t $S -l -- '\;'
+    else tmux send-keys -t $S -l -- "$c"; fi
+    sleep "$DELAY"
+  done
+}
+
+case $1 in
+  start)
+    tmux has-session -t $S 2>/dev/null && { echo "session $S exists"; screen; exit 0; }
+    tmux new-session -d -s $S -x 80 -y 25 "TERM=vt100 telnet 192.168.1.100"
+    tmux set-option -t $S status off >/dev/null
+    tmux set-window-option -t $S window-size manual >/dev/null 2>&1
+    tmux set-option -t $S history-limit 50000 >/dev/null
+    tmux pipe-pane -t $S -o "cat >> '$DIR/session.log'"
+    waitq 15 ;;
+  s) typeslow "$2"; tmux send-keys -t $S Enter; waitq "${3:-20}" ;;
+  g) # game move(s): each arg is one command; prints only the new output
+     shift; L="$DIR/session.log"
+     for cmd; do
+       off=$(stat -c %s "$L")
+       typeslow "$cmd"; tmux send-keys -t $S Enter
+       # wait for the output to end in a prompt (">", "Name:", "affirmative): >"), max 90 s
+       for ((i=0; i<360; i++)); do
+         sleep 0.25
+         t=$(tail -c +$((off+1)) "$L" | tr -d '\r\000' | tail -c 40)
+         if [[ ${#t} -gt $(( ${#cmd} + 2 )) && ( $t == *'>' || $t == *'Name: ' || $t == *'*' ) ]]; then
+           sz=$(stat -c %s "$L"); sleep 0.8
+           [[ $(stat -c %s "$L") == "$sz" ]] && break
+         fi
+       done
+       tail -c +$((off+1)) "$L" | tr -d '\r\000' | sed 's/\x1b\[[0-9;]*[A-Za-z]//g'
+     done; echo ;;
+  t) typeslow "$2"; waitq "${3:-20}" ;;
+  k) shift; to=20; args=()
+     for a; do [[ $a =~ ^[0-9]+$ ]] && to=$a || args+=("$a"); done
+     for a in "${args[@]}"; do tmux send-keys -t $S "$a"; sleep "$DELAY"; done
+     waitq "$to" ;;
+  w) waitq "${2:-20}" ;;
+  screen) screen ;;
+  stop) tmux kill-session -t $S ;;
+  *) sed -n '2,11p' "$0"; exit 1 ;;
+esac

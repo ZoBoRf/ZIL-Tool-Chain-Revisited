@@ -1,0 +1,61 @@
+From babc2c987241b6c6b7240269e8b4684b479e821d Mon Sep 17 00:00:00 2001
+From: Hamster <ed.zoBoRf@fRoBoz.de>
+Date: Wed, 2 Dec 2026 16:14:59 +0100
+Subject: [PATCH 3/3] Muddle 55: apply the GCPWRT .MPVA fix by a DDT patch.
+
+Muddle 55 (MUDSAV; TS MUD55) exists only as a binary, and has the same
+GCPWRT code as Muddle 54 and 56, so GC-DUMP/PURIFY fail on KL10/KS10
+the same way (e.g. "PURPG; 703752>>BLT 1,1777(2)", or "FATAL ERROR MPV
+IN GARBAGE COLLECTOR").  The binary has symbols, so the build patches
+GCPWRT+7..+11 exactly like the source fix: SOS TSINTR, .SUSET
+[.RMPVA,,A], ANDCMI A,1777 instead of the dead MOVE A,TSAVA.  The
+symbol table is kept.  PCOMP, ASSEM, ECOMP and ZONE 55SAVE run on this
+interpreter and get the fix as well.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ build/muddle.tcl | 12 ++++++++++++
+ doc/muddle.md    |  4 ++--
+ 2 files changed, 14 insertions(+), 2 deletions(-)
+
+diff --git a/build/muddle.tcl b/build/muddle.tcl
+index b05a79c..40db494 100644
+--- a/build/muddle.tcl
++++ b/build/muddle.tcl
+@@ -45,6 +45,18 @@ midas "sys3; ts combat" "sysen3; combat" {
+ 
+ midas "sys3; ts pick" "sysen2; pick"
+ 
++# Muddle 55 exists only as a binary.  Fix GC-DUMP/PURIFY on KL10/KS10 the
++# same way as in the Muddle 54 and 56 sources (INTERR, GCPWRT): round the
++# .MPVA address down to its page.  The dead MOVE A,TSAVA makes room, so
++# nothing moves.  On a KA10 the ANDCMI changes nothing.
++purify mud55 "mudsav; ts mud55" {
++    respond "*" "gcpwrt+7/"
++    respond "TSAVA" "SOS TSINTR\n"
++    respond "GCPWRT+10/" ".SUSET CLUNQ+76\n"
++    respond "GCPWRT+11/" "ANDCMI 1,1777\r"
++    respond "\n" ":pdump mudsav; ts mud55\r"
++}
++
+ make_link "sys1;ts mud55" "mudsav;ts mud55"
+ 
+ #Build Muddle PCOMP compiler.
+diff --git a/doc/muddle.md b/doc/muddle.md
+index 1b4e2ef..e4e6bf9 100644
+--- a/doc/muddle.md
++++ b/doc/muddle.md
+@@ -140,8 +140,8 @@ While dumping, Muddle makes its pages read-only and copies a page when
+ it is written to.  It gets the page from the `.MPVA` user variable,
+ which holds the page boundary on a KA10, but the exact faulting address
+ on a KL10 or KS10.  Muddle 54 and 56 round it down to the page.
+-`:mud55` exists only as a binary and lacks that rounding: on a KL10 or
+-KS10 its `GC-DUMP` crashes or writes wrong data.
++Muddle 55 exists only as a binary, so the build patches it the same way
++(`build/muddle.tcl`).
+ 
+ ### More Information
+ 
+-- 
+2.47.3
+

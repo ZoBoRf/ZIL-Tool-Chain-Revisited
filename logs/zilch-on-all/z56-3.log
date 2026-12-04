@@ -1,0 +1,35 @@
+Trying 192.168.1.100...
+Connected to 192.168.1.100.
+Escape character is '^]'.
+DB-ITS
+It's a lovely day to be a turist!
+
+DB ITS.1652. DDT.1549.
+TTY 11
+You're all alone, Fair share = 7%
+Welcome to ITS!
+
+For brief information, type ?
+For a list of colon commands, type :? and press Enter.
+For the full info system, type :INFO and Enter.
+
+Happy hacking!
+:login z56
+
+To see system messages, do ":MSGS<CR>"
+:mdl
+MUDDLE 56 IN OPERATION.
+LISTENING-AT-LEVEL 1 PROCESS 1
+<FLOAD "RZAP MUD">$
+ZAP pass #1 completed in 125 seconds.
+ZAP pass #2 completed in 174 seconds.
+94348 bytes used.
+75 instructions assembled per second.
+
+:KILL 
+*<QUIT>?U? $:listf
+ Usage is       :PT long filename to print
+        :PF long directory to list
+        :CY source, destination
+:KILL 
+*

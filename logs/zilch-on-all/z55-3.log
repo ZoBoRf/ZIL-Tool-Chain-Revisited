@@ -1,0 +1,2416 @@
+Trying 192.168.1.100...
+Connected to 192.168.1.100.
+Escape character is '^]'.
+DB-ITS
+It's a lovely day to be a turist!
+
+DB ITS.1652. DDT.1549.
+TTY 11
+You're all alone, Fair share = 7%
+Welcome to ITS!
+
+For brief information, type ?
+For a list of colon commands, type :? and press Enter.
+For the full info system, type :INFO and Enter.
+
+Happy hacking!
+:login z55
+
+To see system messages, do ":MSGS<CR>"
+:mud55
+MUDDLE 55 IN OPERATION.
+LISTENING-AT-LEVEL 1 PROCESS 1
+<FLOAD "RZILCH MUD">$
+/ZSTR 
+ZIL Debugging Compiler 4.5
+--------------------------
+Input file: ZORK2.ZILLoader/ ZORK II: The Wizard of Frobozz
+
+Input file: DUNGEON.ZIL/SORTX 
+Input file: SYNTAX.ZIL
+Input file: MACROS.ZIL
+Compiling routine: ZPROB
+Global reference: LUCKY
+Code length: 1 bytes.
+Compilation time: 0.35480111E-2 seconds.
+Compiling routine: PICK-ONE
+Code length: 1 bytes.
+Compilation time: 0.0000000 seconds.
+Input file: CLOCK.ZIL
+Compiling routine: DEMON
+Routine called: INT
+Code length: 3 bytes.
+Compilation time: 0.18479973E-2 seconds.
+Compiling routine: QUEUE
+Routine called: INT
+Code length: 3 bytes.
+Compilation time: 0.0000000 seconds.
+Compiling routine: INT
+Code length: 5 bytes.
+Compilation time: 0.55480003E-2 seconds.
+Compiling routine: CLOCKER
+Global reference: CLOCK-WAIT
+Global reference: P-WON
+Routine called: STACK
+Code length: 4 bytes.
+Compilation time: 0.83280056E-2 seconds.
+Input file: MAIN.ZIL
+Compiling routine: GO
+Routine called: QUEUE
+Routine called: QUEUE
+Routine called: V-VERSION
+Routine called: V-LOOK
+Routine called: MAIN-LOOP
+
+ ** WARNING Atomic argument to routine assumed constant - I-WIZARD
+
+ ** WARNING Atomic argument to routine assumed constant - I-LANTERN
+
+Code length: 0 bytes.
+Compilation time: 0.10299995E-1 seconds.
+Compiling routine: MAIN-LOOP
+Routine called: PARSER
+Routine called: PERFORM
+Routine called: PERFORM
+Global reference: P-OFLAG
+Routine called: WORD-PRINT
+Routine called: PERFORM
+Routine called: CLOCKER
+Code length: 10 bytes.
+Compilation time: 0.13602399 seconds.
+Compiling routine: PERFORM
+Routine called: STACK
+Routine called: STACK
+Routine called: STACK
+Routine called: STACK
+Routine called: STACK
+Routine called: STACK
+Routine called: STACK
+Code length: 7 bytes.
+Compilation time: 0.19631996E-1 seconds.
+Input file: PARSER.ZIL
+Compiling routine: PARSER
+Routine called: CLEAR-ITBL
+Global reference: P-CONT
+Global reference: QUOTE-FLAG
+Routine called: WT?
+Routine called: WT?
+Routine called: WT?
+Routine called: WT?
+Routine called: WT?
+Routine called: CLAUSE
+Routine called: WT?
+Routine called: UNKNOWN-WORD
+Global reference: P-OFLAG
+Routine called: ORPHAN-MERGE
+Routine called: SYNTAX-CHECK
+Routine called: SNARF-OBJECTS
+Routine called: TAKE-CHECK
+Routine called: MANY-CHECK
+ ** WARNING - Non-predicate jump flushed SET
+Code length: 8 bytes.
+Compilation time: 0.80287992E-1 seconds.
+Compiling routine: WT?
+Code length: 5 bytes.
+Compilation time: 0.51880031E-2 seconds.
+Compiling routine: CLAUSE
+Routine called: WT?
+Routine called: WT?
+Routine called: WT?
+Routine called: WT?
+Routine called: WT?
+Routine called: WT?
+Routine called: WT?
+Routine called: WT?
+Routine called: UNKNOWN-WORD
+Code length: 8 bytes.
+Compilation time: 0.12461200 seconds.
+Compiling routine: ORPHAN-MERGE
+Global reference: P-ACLAUSE
+Routine called: ACLAUSE-WIN
+Routine called: ACLAUSE-WIN
+Code length: 7 bytes.
+Compilation time: 0.29516011E-1 seconds.
+Compiling routine: ACLAUSE-WIN
+Routine called: CLAUSE-COPY
+Code length: 1 bytes.
+Compilation time: 0.32959878E-2 seconds.
+Compiling routine: WORD-PRINT
+Code length: 2 bytes.
+Compilation time: 0.22720098E-2 seconds.
+Compiling routine: UNKNOWN-WORD
+Routine called: WORD-PRINT
+Code length: 2 bytes.
+Compilation time: 0.45199990E-2 seconds.
+Compiling routine: CLEAR-ITBL
+Code length: 1 bytes.
+Compilation time: 0.21440088E-2 seconds.
+Compiling routine: SYNTAX-CHECK
+Routine called: SYNTAX-FOUND
+Routine called: GWIM
+Routine called: SYNTAX-FOUND
+Routine called: GWIM
+Routine called: SYNTAX-FOUND
+Routine called: ORPHAN
+Routine called: WORD-PRINT
+Routine called: CLAUSE-PRINT
+Routine called: PREP-PRINT
+Code length: 9 bytes.
+Compilation time: 0.13418400 seconds.
+Compiling routine: ORPHAN
+Routine called: CLAUSE-COPY
+Routine called: CLAUSE-COPY
+Code length: 3 bytes.
+Compilation time: 0.98159909E-2 seconds.
+Compiling routine: CLAUSE-PRINT
+Routine called: PREP-PRINT
+Global reference: P-OFLAG
+Routine called: WORD-PRINT
+Code length: 5 bytes.
+Compilation time: 0.73280036E-2 seconds.
+Compiling routine: PREP-PRINT
+Routine called: PREP-FIND
+Code length: 1 bytes.
+Compilation time: 0.15760064E-2 seconds.
+Compiling routine: CLAUSE-COPY
+Routine called: CLAUSE-ADD
+Routine called: CLAUSE-ADD
+Code length: 5 bytes.
+Compilation time: 0.84519982E-2 seconds.
+Compiling routine: CLAUSE-ADD
+Code length: 2 bytes.
+Compilation time: 0.23400187E-2 seconds.
+Compiling routine: PREP-FIND
+Code length: 3 bytes.
+Compilation time: 0.41399896E-2 seconds.
+Compiling routine: SYNTAX-FOUND
+Code length: 1 bytes.
+Compilation time: 0.14079809E-2 seconds.
+Compiling routine: GWIM
+Routine called: GET-OBJECT
+Routine called: PREP-FIND
+Code length: 4 bytes.
+Compilation time: 0.16315996E-1 seconds.
+Compiling routine: SNARF-OBJECTS
+Routine called: SNARFEM
+Routine called: BUT-MERGE
+Routine called: SNARFEM
+Routine called: BUT-MERGE
+Routine called: BUT-MERGE
+Code length: 1 bytes.
+Compilation time: 0.11263996E-1 seconds.
+Compiling routine: BUT-MERGE
+Routine called: ZMEMQ
+Code length: 7 bytes.
+Compilation time: 0.66120028E-2 seconds.
+Compiling routine: SNARFEM
+Routine called: GET-OBJECT
+Routine called: GET-OBJECT
+Routine called: GET-OBJECT
+Routine called: GET-OBJECT
+Routine called: WT?
+Routine called: WT?
+Routine called: WT?
+Code length: 9 bytes.
+Compilation time: 0.38783997E-1 seconds.
+Compiling routine: GET-OBJECT
+Routine called: WT?
+Routine called: GLOBAL-CHECK
+Global reference: LIT
+Routine called: DO-SL
+Routine called: DO-SL
+Routine called: DO-SL
+Routine called: WHICH-PRINT
+Routine called: ORPHAN
+Global reference: P-ADJ
+Global reference: P-NAM
+Code length: 7 bytes.
+Compilation time: 0.57087987E-1 seconds.
+Compiling routine: WHICH-PRINT
+Code length: 5 bytes.
+Compilation time: 0.10984000 seconds.
+Compiling routine: GLOBAL-CHECK
+Routine called: THIS-IT?
+Routine called: OBJ-FOUND
+Routine called: OBJ-FOUND
+Routine called: DO-SL
+Code length: 8 bytes.
+Compilation time: 0.11395990E-1 seconds.
+Compiling routine: DO-SL
+Routine called: SEARCH-LIST
+Routine called: SEARCH-LIST
+Routine called: SEARCH-LIST
+Code length: 4 bytes.
+Compilation time: 0.65639913E-2 seconds.
+Compiling routine: SEARCH-LIST
+Routine called: THIS-IT?
+Routine called: OBJ-FOUND
+Routine called: SEARCH-LIST
+Code length: 5 bytes.
+Compilation time: 0.13568013E-1 seconds.
+Compiling routine: OBJ-FOUND
+Code length: 3 bytes.
+Compilation time: 0.23480057E-2 seconds.
+Compiling routine: TAKE-CHECK
+Routine called: ITAKE-CHECK
+Routine called: ITAKE-CHECK
+Code length: 0 bytes.
+Compilation time: 0.27559995E-2 seconds.
+Compiling routine: ITAKE-CHECK
+Routine called: ITAKE
+Code length: 5 bytes.
+Compilation time: 0.11600017E-1 seconds.
+Compiling routine: MANY-CHECK
+Global reference: P-OFLAG
+Routine called: WORD-PRINT
+Code length: 2 bytes.
+Compilation time: 0.13704001E-1 seconds.
+Compiling routine: ZMEMQ
+Code length: 4 bytes.
+Compilation time: 0.52079856E-2 seconds.
+Compiling routine: ZMEMQB
+Code length: 4 bytes.
+Compilation time: 0.10600090E-2 seconds.
+Compiling routine: LIT?
+Routine called: DO-SL
+Routine called: DO-SL
+Code length: 3 bytes.
+Compilation time: 0.71359872E-2 seconds.
+Input file: DEMONS.ZIL
+Compiling routine: I-SWORD
+Routine called: INT
+Routine called: INFESTED?
+Routine called: INFESTED?
+
+ ** WARNING Atomic argument to routine assumed constant - I-SWORD
+
+Code length: 6 bytes.
+Compilation time: 0.21623998E-1 seconds.
+Compiling routine: INFESTED?
+Code length: 2 bytes.
+Compilation time: 0.26199817E-2 seconds.
+Input file: VERBS.ZIL
+Compiling routine: V-VERBOSE
+Code length: 0 bytes.
+Compilation time: 0.20999908E-2 seconds.
+Compiling routine: V-BRIEF
+Code length: 0 bytes.
+Compilation time: 0.21080076E-2 seconds.
+Compiling routine: V-SUPER-BRIEF
+Code length: 0 bytes.
+Compilation time: 0.16680061E-2 seconds.
+Compiling routine: V-LOOK
+Routine called: DESCRIBE-ROOM
+Routine called: DESCRIBE-OBJECTS
+Code length: 0 bytes.
+Compilation time: 0.25079846E-2 seconds.
+Compiling routine: V-FIRST-LOOK
+Routine called: DESCRIBE-ROOM
+Routine called: DESCRIBE-OBJECTS
+Code length: 0 bytes.
+Compilation time: 0.30120015E-2 seconds.
+Compiling routine: V-EXAMINE
+Routine called: V-LOOK-INSIDE
+Code length: 0 bytes.
+Compilation time: 0.63599944E-2 seconds.
+Compiling routine: DESCRIBE-ROOM
+Routine called: STACK
+Routine called: STACK
+Routine called: STACK
+Code length: 4 bytes.
+Compilation time: 0.22635996E-1 seconds.
+Compiling routine: DESCRIBE-OBJECTS
+Global reference: LIT
+Routine called: PRINT-CONT
+Code length: 1 bytes.
+Compilation time: 0.63000023E-2 seconds.
+Compiling routine: DESCRIBE-OBJECT
+Routine called: STACK
+Routine called: SEE-INSIDE?
+Routine called: PRINT-CONT
+Code length: 5 bytes.
+Compilation time: 0.18311977E-1 seconds.
+Compiling routine: PRINT-CONT
+Routine called: SEE-INSIDE?
+Routine called: PRINT-CONT
+Routine called: PICK-ONE
+Routine called: PRINT-CONT
+Routine called: FIRSTER
+Routine called: DESCRIBE-OBJECT
+Routine called: SEE-INSIDE?
+Routine called: PRINT-CONT
+Code length: 9 bytes.
+Compilation time: 0.37247985E-1 seconds.
+Compiling routine: FIRSTER
+Code length: 2 bytes.
+Compilation time: 0.95439851E-2 seconds.
+Compiling routine: SCORE-UPD
+Code length: 1 bytes.
+Compilation time: 0.12879967E-2 seconds.
+Compiling routine: SCORE-OBJ
+Routine called: SCORE-UPD
+Code length: 2 bytes.
+Compilation time: 0.37319958E-2 seconds.
+Compiling routine: V-SCORE
+Global reference: WON-FLAG
+Code length: 1 bytes.
+Compilation time: 0.19292026E-1 seconds.
+Compiling routine: FINISH
+Routine called: V-SCORE
+Code length: 0 bytes.
+Compilation time: 0.12120008E-2 seconds.
+Compiling routine: V-QUIT
+Routine called: V-SCORE
+Routine called: YES?
+ ** WARNING - Non-predicate jump flushed PRINTI
+Code length: 2 bytes.
+Compilation time: 0.62919855E-2 seconds.
+Compiling routine: YES?
+Code length: 0 bytes.
+Compilation time: 0.25240182E-2 seconds.
+Compiling routine: V-VERSION
+Code length: 1 bytes.
+Compilation time: 0.11381599 seconds.
+Compiling routine: V-AGAIN
+Routine called: PERFORM
+Routine called: PERFORM
+Code length: 1 bytes.
+Compilation time: 0.96000134E-2 seconds.
+Compiling routine: JIGS-UP
+Routine called: SCORE-UPD
+Routine called: GOTO
+Routine called: RANDOMIZE-OBJECTS
+Routine called: KILL-INTERRUPTS
+Code length: 2 bytes.
+Compilation time: 0.86799860E-2 seconds.
+Compiling routine: RANDOMIZE-OBJECTS
+Code length: 4 bytes.
+Compilation time: 0.75359940E-2 seconds.
+Compiling routine: KILL-INTERRUPTS
+Routine called: INT
+Routine called: INT
+Routine called: INT
+Routine called: INT
+Routine called: INT
+ ** WARNING Atomic argument to routine assumed constant - I-GNOME
+
+ ** WARNING Atomic argument to routine assumed constant - I-NERVOUS
+
+ ** WARNING Atomic argument to routine assumed constant - I-ZGNOME-OUT
+
+ ** WARNING Atomic argument to routine assumed constant - I-ZGNOME
+
+ ** WARNING Atomic argument to routine assumed constant - I-DRAGON
+
+Code length: 0 bytes.
+Compilation time: 0.98080039E-2 seconds.
+Compiling routine: V-RESTORE
+Routine called: V-FIRST-LOOK
+Code length: 0 bytes.
+Compilation time: 0.37879943E-2 seconds.
+Compiling routine: V-SAVE
+Code length: 0 bytes.
+Compilation time: 0.33279955E-2 seconds.
+Compiling routine: V-RESTART
+Routine called: V-SCORE
+Routine called: YES?
+Code length: 0 bytes.
+Compilation time: 0.53319931E-2 seconds.
+Compiling routine: V-WALK-AROUND
+Code length: 0 bytes.
+Compilation time: 0.16559958E-2 seconds.
+Compiling routine: V-LAUNCH
+Code length: 0 bytes.
+Compilation time: 0.35719871E-2 seconds.
+Compiling routine: GO-NEXT
+Routine called: LKP
+Routine called: GOTO
+Code length: 2 bytes.
+Compilation time: 0.27280151E-2 seconds.
+Compiling routine: LKP
+Code length: 4 bytes.
+Compilation time: 0.42360126E-2 seconds.
+Compiling routine: V-WALK
+Routine called: GOTO
+Routine called: STACK
+Routine called: GOTO
+Routine called: GOTO
+Routine called: GOTO
+Global reference: SPRAYED?
+Routine called: JIGS-UP
+Code length: 5 bytes.
+Compilation time: 0.35715997E-1 seconds.
+Compiling routine: V-INVENTORY
+Routine called: PRINT-CONT
+Code length: 0 bytes.
+Compilation time: 0.15640258E-2 seconds.
+Compiling routine: PRE-TAKE
+Global reference: PRSI
+Code length: 0 bytes.
+Compilation time: 0.11624008E-1 seconds.
+Compiling routine: V-TAKE
+Routine called: ITAKE
+Code length: 0 bytes.
+Compilation time: 0.26560127E-2 seconds.
+Compiling routine: ITAKE
+Global reference: DEAD
+Routine called: PICK-ONE
+Routine called: WEIGHT
+Routine called: WEIGHT
+Routine called: CCOUNT
+Routine called: PERFORM
+Routine called: RIPOFF
+Routine called: SCORE-OBJ
+Code length: 3 bytes.
+Compilation time: 0.30808001E-1 seconds.
+Compiling routine: PRE-PUT
+Code length: 0 bytes.
+Compilation time: 0.31040012E-2 seconds.
+Compiling routine: V-PUT
+Routine called: WEIGHT
+Routine called: WEIGHT
+Routine called: HELD?
+Routine called: ITAKE
+Routine called: SCORE-OBJ
+Code length: 0 bytes.
+Compilation time: 0.20135998E-1 seconds.
+Compiling routine: PRE-DROP
+Routine called: PERFORM
+Code length: 0 bytes.
+Compilation time: 0.23919939E-2 seconds.
+Compiling routine: PRE-GIVE
+Routine called: HELD?
+Code length: 0 bytes.
+Compilation time: 0.29840171E-2 seconds.
+Compiling routine: PRE-SGIVE
+Routine called: PERFORM
+Code length: 0 bytes.
+Compilation time: 0.14320015E-2 seconds.
+Compiling routine: V-GIVE
+Routine called: IDROP
+Code length: 0 bytes.
+Compilation time: 0.57239830E-2 seconds.
+Compiling routine: V-SGIVE
+Code length: 0 bytes.
+Compilation time: 0.15279948E-2 seconds.
+Compiling routine: V-DROP
+Routine called: IDROP
+Code length: 0 bytes.
+Compilation time: 0.19679963E-2 seconds.
+Compiling routine: V-THROW
+Routine called: IDROP
+Code length: 0 bytes.
+Compilation time: 0.26920139E-2 seconds.
+Compiling routine: IDROP
+Code length: 0 bytes.
+Compilation time: 0.11312800 seconds.
+Compiling routine: V-OPEN
+Routine called: PRINT-CONTENTS
+Code length: 2 bytes.
+Compilation time: 0.21100014E-1 seconds.
+Compiling routine: PRINT-CONTENTS
+Code length: 4 bytes.
+Compilation time: 0.70120096E-2 seconds.
+Compiling routine: V-CLOSE
+Code length: 0 bytes.
+Compilation time: 0.89280009E-2 seconds.
+Compiling routine: CCOUNT
+Code length: 3 bytes.
+Compilation time: 0.23599863E-2 seconds.
+Compiling routine: WEIGHT
+Routine called: WEIGHT
+Code length: 3 bytes.
+Compilation time: 0.34999847E-2 seconds.
+Compiling routine: V-BUG
+Code length: 0 bytes.
+Compilation time: 0.18799901E-2 seconds.
+Compiling routine: V-SCRIPT
+Code length: 0 bytes.
+Compilation time: 0.24559795E-2 seconds.
+Compiling routine: V-UNSCRIPT
+Code length: 0 bytes.
+Compilation time: 0.0000000 seconds.
+Compiling routine: PRE-MOVE
+Routine called: HELD?
+Code length: 0 bytes.
+Compilation time: 0.37320256E-2 seconds.
+Compiling routine: V-MOVE
+Code length: 0 bytes.
+Compilation time: 0.54759979E-2 seconds.
+Compiling routine: V-LAMP-ON
+Routine called: LIT?
+Routine called: V-LOOK
+Code length: 0 bytes.
+Compilation time: 0.74520111E-2 seconds.
+Compiling routine: V-LAMP-OFF
+Global reference: LIT
+Routine called: LIT?
+Routine called: LIT?
+Code length: 0 bytes.
+Compilation time: 0.99560022E-2 seconds.
+Compiling routine: V-WAIT
+Routine called: CLOCKER
+Code length: 1 bytes.
+Compilation time: 0.43759942E-2 seconds.
+Compiling routine: PRE-BOARD
+Code length: 1 bytes.
+Compilation time: 0.93199908E-2 seconds.
+Compiling routine: V-BOARD
+Routine called: STACK
+Code length: 1 bytes.
+Compilation time: 0.35319924E-2 seconds.
+Compiling routine: V-DISEMBARK
+Code length: 0 bytes.
+Compilation time: 0.59359967E-2 seconds.
+Compiling routine: V-BLAST
+Code length: 0 bytes.
+Compilation time: 0.10613200 seconds.
+Compiling routine: GOTO
+Routine called: LIT?
+Global reference: SPRAYED?
+Routine called: JIGS-UP
+Routine called: STACK
+Routine called: SCORE-OBJ
+Routine called: V-FIRST-LOOK
+Code length: 6 bytes.
+Compilation time: 0.26560008E-1 seconds.
+Compiling routine: V-BACK
+Code length: 0 bytes.
+Compilation time: 0.16160011E-2 seconds.
+Compiling routine: PRE-POUR-ON
+Code length: 0 bytes.
+Compilation time: 0.32119750E-2 seconds.
+Compiling routine: V-POUR-ON
+Code length: 0 bytes.
+Compilation time: 0.65839886E-2 seconds.
+Compiling routine: V-SPRAY
+Routine called: V-SQUEEZE
+Code length: 0 bytes.
+Compilation time: 0.12919902E-2 seconds.
+Compiling routine: V-SSPRAY
+Routine called: PERFORM
+Code length: 0 bytes.
+Compilation time: 0.12919902E-2 seconds.
+Compiling routine: V-SQUEEZE
+Code length: 0 bytes.
+Compilation time: 0.40199756E-2 seconds.
+Compiling routine: PRE-OIL
+Code length: 0 bytes.
+Compilation time: 0.16199946E-2 seconds.
+Compiling routine: V-OIL
+Code length: 0 bytes.
+Compilation time: 0.15360116E-2 seconds.
+Compiling routine: PRE-FILL
+Routine called: ZMEMQB
+Routine called: PERFORM
+Code length: 1 bytes.
+Compilation time: 0.70039629E-2 seconds.
+Compiling routine: V-FILL
+Routine called: GLOBAL-IN?
+Routine called: PERFORM
+Routine called: PERFORM
+Code length: 0 bytes.
+Compilation time: 0.83319544E-2 seconds.
+Compiling routine: V-ADVENT
+Code length: 0 bytes.
+Compilation time: 0.15199780E-2 seconds.
+Compiling routine: V-DRINK
+Routine called: V-EAT
+Code length: 0 bytes.
+Compilation time: 0.88000297E-3 seconds.
+Compiling routine: V-EAT
+Code length: 3 bytes.
+Compilation time: 0.17472028E-1 seconds.
+Compiling routine: V-CURSES
+Global reference: PRSO
+Code length: 0 bytes.
+Compilation time: 0.61440467E-2 seconds.
+Compiling routine: V-LISTEN
+Code length: 0 bytes.
+Compilation time: 0.22360086E-2 seconds.
+Compiling routine: V-FOLLOW
+Code length: 0 bytes.
+Compilation time: 0.15680193E-2 seconds.
+Compiling routine: V-PRAY
+Code length: 0 bytes.
+Compilation time: 0.14839768E-2 seconds.
+Compiling routine: V-LEAP
+Global reference: PRSO
+Routine called: V-SKIP
+Routine called: PICK-ONE
+Routine called: JIGS-UP
+Routine called: V-SKIP
+Routine called: V-SKIP
+Code length: 2 bytes.
+Compilation time: 0.11375200 seconds.
+Compiling routine: V-SKIP
+Routine called: PICK-ONE
+Code length: 0 bytes.
+Compilation time: 0.21679997E-2 seconds.
+Compiling routine: V-LEAVE
+Routine called: PERFORM
+Code length: 0 bytes.
+Compilation time: 0.0000000 seconds.
+Compiling routine: V-HELLO
+Global reference: PRSO
+Routine called: PICK-ONE
+Code length: 0 bytes.
+Compilation time: 0.14212012E-1 seconds.
+Compiling routine: PRE-READ
+Code length: 0 bytes.
+Compilation time: 0.51479935E-2 seconds.
+Compiling routine: V-READ
+Code length: 0 bytes.
+Compilation time: 0.46359896E-2 seconds.
+Compiling routine: V-LOOK-UNDER
+Code length: 0 bytes.
+Compilation time: 0.16199946E-2 seconds.
+Compiling routine: V-LOOK-BEHIND
+Code length: 0 bytes.
+Compilation time: 0.24240016E-2 seconds.
+Compiling routine: V-LOOK-INSIDE
+Routine called: SEE-INSIDE?
+Routine called: PRINT-CONT
+Code length: 0 bytes.
+Compilation time: 0.22076010E-1 seconds.
+Compiling routine: SEE-INSIDE?
+Code length: 1 bytes.
+Compilation time: 0.27800202E-2 seconds.
+Compiling routine: V-REPENT
+Code length: 0 bytes.
+Compilation time: 0.17559528E-2 seconds.
+Compiling routine: PRE-BURN
+Code length: 0 bytes.
+Compilation time: 0.68960189E-2 seconds.
+Compiling routine: V-BURN
+Routine called: BALLOON-BURN
+Routine called: JIGS-UP
+Code length: 0 bytes.
+Compilation time: 0.13511955E-1 seconds.
+Compiling routine: PRE-TURN
+Code length: 0 bytes.
+Compilation time: 0.45679807E-2 seconds.
+Compiling routine: V-TURN
+Code length: 0 bytes.
+Compilation time: 0.15400052E-2 seconds.
+Compiling routine: V-PUMP
+Code length: 0 bytes.
+Compilation time: 0.14920234E-2 seconds.
+Compiling routine: V-INFLATE
+Code length: 0 bytes.
+Compilation time: 0.17319917E-2 seconds.
+Compiling routine: V-DEFLATE
+Code length: 0 bytes.
+Compilation time: 0.31960010E-2 seconds.
+Compiling routine: V-LOCK
+Code length: 0 bytes.
+Compilation time: 0.14600157E-2 seconds.
+Compiling routine: V-PICK
+Code length: 0 bytes.
+Compilation time: 0.14600157E-2 seconds.
+Compiling routine: V-UNLOCK
+Code length: 0 bytes.
+Compilation time: 0.14799833E-2 seconds.
+Compiling routine: V-CUT
+Routine called: PERFORM
+Code length: 0 bytes.
+Compilation time: 0.10200023E-1 seconds.
+Compiling routine: V-KILL
+Routine called: IKILL
+Code length: 0 bytes.
+Compilation time: 0.17679929E-2 seconds.
+Compiling routine: IKILL
+Code length: 1 bytes.
+Compilation time: 0.88639855E-2 seconds.
+Compiling routine: V-ATTACK
+Routine called: IKILL
+Code length: 0 bytes.
+Compilation time: 0.17399787E-2 seconds.
+Compiling routine: V-SWING
+Routine called: PERFORM
+Code length: 0 bytes.
+Compilation time: 0.24319887E-2 seconds.
+Compiling routine: V-KICK
+Routine called: HACK-HACK
+Code length: 0 bytes.
+Compilation time: 0.0000000 seconds.
+Compiling routine: PRE-WAVE
+Code length: 0 bytes.
+Compilation time: 0.42800307E-2 seconds.
+Compiling routine: V-WAVE
+Routine called: HACK-HACK
+Code length: 0 bytes.
+Compilation time: 0.18520355E-2 seconds.
+Compiling routine: V-RAISE
+Routine called: HACK-HACK
+Code length: 0 bytes.
+Compilation time: 0.17400383E-2 seconds.
+Compiling routine: V-LOWER
+Routine called: HACK-HACK
+Code length: 0 bytes.
+Compilation time: 0.17960071E-2 seconds.
+Compiling routine: V-RUB
+Routine called: HACK-HACK
+Code length: 0 bytes.
+Compilation time: 0.17160177E-2 seconds.
+Compiling routine: V-PUSH
+Routine called: HACK-HACK
+Code length: 0 bytes.
+Compilation time: 0.13200044E-2 seconds.
+Compiling routine: PRE-MUNG
+Routine called: HACK-HACK
+Code length: 0 bytes.
+Compilation time: 0.77000260E-2 seconds.
+Compiling routine: V-MUNG
+Code length: 0 bytes.
+Compilation time: 0.11039972E-2 seconds.
+Compiling routine: HACK-HACK
+Routine called: PICK-ONE
+Code length: 1 bytes.
+Compilation time: 0.70480108E-2 seconds.
+Compiling routine: WORD-TYPE
+Routine called: ZMEMQ
+Code length: 3 bytes.
+Compilation time: 0.18560290E-2 seconds.
+Compiling routine: V-KNOCK
+Routine called: WORD-TYPE
+Code length: 0 bytes.
+Compilation time: 0.47559738E-2 seconds.
+Compiling routine: V-CHOMP
+Code length: 0 bytes.
+Compilation time: 0.12879967E-2 seconds.
+Compiling routine: V-FROBOZZ
+Code length: 0 bytes.
+Compilation time: 0.22760033E-2 seconds.
+Compiling routine: V-WIN
+Code length: 0 bytes.
+Compilation time: 0.14600157E-2 seconds.
+Compiling routine: V-YELL
+Code length: 0 bytes.
+Compilation time: 0.16720294E-2 seconds.
+Compiling routine: V-PLUG
+Code length: 0 bytes.
+Compilation time: 0.14280080E-2 seconds.
+Compiling routine: V-EXORCISE
+Code length: 0 bytes.
+Compilation time: 0.14280080E-2 seconds.
+Compiling routine: V-SHAKE
+Code length: 1 bytes.
+Compilation time: 0.15491962E-1 seconds.
+Compiling routine: PRE-DIG
+Code length: 0 bytes.
+Compilation time: 0.10139602 seconds.
+Compiling routine: V-DIG
+Code length: 0 bytes.
+Compilation time: 0.14399886E-2 seconds.
+Compiling routine: V-SMELL
+Code length: 0 bytes.
+Compilation time: 0.20840167E-2 seconds.
+Compiling routine: GLOBAL-IN?
+Routine called: ZMEMQB
+Code length: 3 bytes.
+Compilation time: 0.38560032E-2 seconds.
+Compiling routine: V-SWIM
+Global reference: PRSO
+Code length: 0 bytes.
+Compilation time: 0.50200223E-2 seconds.
+Compiling routine: PRE-UNTIE
+Code length: 0 bytes.
+Compilation time: 0.36199688E-2 seconds.
+Compiling routine: V-UNTIE
+Code length: 0 bytes.
+Compilation time: 0.15360116E-2 seconds.
+Compiling routine: PRE-TIE
+Code length: 0 bytes.
+Compilation time: 0.25680065E-2 seconds.
+Compiling routine: V-TIE
+Code length: 0 bytes.
+Compilation time: 0.34397840E-3 seconds.
+Compiling routine: V-TIE-UP
+Code length: 0 bytes.
+Compilation time: 0.16080141E-2 seconds.
+Compiling routine: V-MELT
+Code length: 0 bytes.
+Compilation time: 0.52398443E-3 seconds.
+Compiling routine: V-MUMBLE
+Code length: 0 bytes.
+Compilation time: 0.49996376E-3 seconds.
+Compiling routine: V-ALARM
+Code length: 0 bytes.
+Compilation time: 0.43960213E-2 seconds.
+Compiling routine: V-ZORK
+Code length: 0 bytes.
+Compilation time: 0.16839504E-2 seconds.
+Compiling routine: MUNG-ROOM
+Code length: 2 bytes.
+Compilation time: 0.13039708E-2 seconds.
+Compiling routine: V-COMMAND
+Code length: 0 bytes.
+Compilation time: 0.42439699E-2 seconds.
+Compiling routine: V-CLIMB-ON
+Routine called: V-CLIMB-UP
+Code length: 0 bytes.
+Compilation time: 0.20360350E-2 seconds.
+Compiling routine: V-CLIMB-FOO
+Routine called: V-CLIMB-UP
+Code length: 0 bytes.
+Compilation time: 0.11959671E-2 seconds.
+Compiling routine: V-CLIMB-UP
+Routine called: PERFORM
+Routine called: ZMEMQ
+Code length: 3 bytes.
+Compilation time: 0.43919682E-2 seconds.
+Compiling routine: V-CLIMB-DOWN
+Routine called: V-CLIMB-UP
+Code length: 0 bytes.
+Compilation time: 0.13359785E-2 seconds.
+Compiling routine: V-SEND
+Code length: 0 bytes.
+Compilation time: 0.20959973E-2 seconds.
+Compiling routine: V-COUNT
+Code length: 2 bytes.
+Compilation time: 0.63480138E-2 seconds.
+Compiling routine: V-PUT-UNDER
+Code length: 0 bytes.
+Compilation time: 0.40079951E-2 seconds.
+Compiling routine: V-PLAY
+Code length: 0 bytes.
+Compilation time: 0.62760114E-2 seconds.
+Compiling routine: V-MAKE
+Code length: 0 bytes.
+Compilation time: 0.39240121E-2 seconds.
+Compiling routine: V-WISH
+Routine called: PERFORM
+Code length: 0 bytes.
+Compilation time: 0.90003013E-3 seconds.
+Compiling routine: V-ENTER
+Routine called: PERFORM
+Code length: 0 bytes.
+Compilation time: 0.10879635E-2 seconds.
+Compiling routine: V-EXIT
+Routine called: PERFORM
+Code length: 0 bytes.
+Compilation time: 0.0000000 seconds.
+Compiling routine: V-CROSS
+Code length: 0 bytes.
+Compilation time: 0.10069602 seconds.
+Compiling routine: V-SEARCH
+Code length: 0 bytes.
+Compilation time: 0.0000000 seconds.
+Compiling routine: V-FIND
+Code length: 1 bytes.
+Compilation time: 0.16188025E-1 seconds.
+Compiling routine: V-TELL
+Code length: 0 bytes.
+Compilation time: 0.57680010E-2 seconds.
+Compiling routine: V-ANSWER
+Code length: 0 bytes.
+Compilation time: 0.25720000E-2 seconds.
+Compiling routine: V-REPLY
+Code length: 0 bytes.
+Compilation time: 0.37360191E-2 seconds.
+Compiling routine: V-IS-IN
+Code length: 0 bytes.
+Compilation time: 0.67719817E-2 seconds.
+Compiling routine: V-KISS
+Code length: 0 bytes.
+Compilation time: 0.16959905E-2 seconds.
+Compiling routine: V-RAPE
+Code length: 0 bytes.
+Compilation time: 0.14879703E-2 seconds.
+Compiling routine: V-DIAGNOSE
+Global reference: DEAD
+Code length: 0 bytes.
+Compilation time: 0.12392044E-1 seconds.
+Compiling routine: V-SAY
+Routine called: PERFORM
+Routine called: FIND-IN
+Code length: 1 bytes.
+Compilation time: 0.70520043E-2 seconds.
+Compiling routine: V-INCANT
+Global reference: SPELL-USED
+Global reference: WAND-ON
+Routine called: QUEUE
+Routine called: PERFORM
+
+ ** WARNING Atomic argument to routine assumed constant - I-SPELL
+
+Code length: 0 bytes.
+Compilation time: 0.79720020E-2 seconds.
+Compiling routine: V-ENCHANT
+Global reference: WAND-ON
+Global reference: SPELL-VICTIM
+Routine called: SCORE-OBJ
+Routine called: REMOVE-CAREFULLY
+Code length: 0 bytes.
+Compilation time: 0.15053200 seconds.
+Compiling routine: V-DISENCHANT
+Code length: 0 bytes.
+Compilation time: 0.23663997E-1 seconds.
+Compiling routine: I-SPELL
+Routine called: PERFORM
+Code length: 0 bytes.
+Compilation time: 0.31999945E-2 seconds.
+Compiling routine: V-$VERIFY
+Code length: 0 bytes.
+Compilation time: 0.46559572E-2 seconds.
+Input file: ACTIONS.ZIL
+Compiling routine: SWORD-FCN
+Routine called: QUEUE
+
+ ** WARNING Atomic argument to routine assumed constant - I-SWORD
+
+Code length: 0 bytes.
+Compilation time: 0.51560401E-2 seconds.
+Compiling routine: CAROUSEL-ROOM-FCN
+Routine called: V-WALK
+Code length: 1 bytes.
+Compilation time: 0.12644052E-1 seconds.
+Compiling routine: OPEN-CLOSE
+Routine called: PICK-ONE
+Routine called: PICK-ONE
+Code length: 3 bytes.
+Compilation time: 0.10555982E-1 seconds.
+Compiling routine: BALLOON-FCN
+Global reference: BINF-FLAG
+Global reference: BTIE-FLAG
+Routine called: QUEUE
+
+ ** WARNING Atomic argument to routine assumed constant - I-BALLOON
+
+Code length: 3 bytes.
+Compilation time: 0.15810400 seconds.
+Compiling routine: I-BALLOON
+Routine called: RISE-AND-SHINE
+Routine called: RISE-AND-SHINE
+Routine called: DECLINE-AND-FALL
+Code length: 0 bytes.
+Compilation time: 0.46039819E-2 seconds.
+Compiling routine: BALLOON-BURN
+Routine called: QUEUE
+Global reference: BINF-FLAG
+Routine called: QUEUE
+
+ ** WARNING Atomic argument to routine assumed constant - I-BURNUP
+
+ ** WARNING Atomic argument to routine assumed constant - I-BALLOON
+
+Code length: 0 bytes.
+Compilation time: 0.13908028E-1 seconds.
+Compiling routine: PUT-BALLOON
+Code length: 2 bytes.
+Compilation time: 0.18759965E-2 seconds.
+Compiling routine: RISE-AND-SHINE
+Routine called: QUEUE
+Routine called: INT
+Routine called: INT
+Routine called: JIGS-UP
+Routine called: LKP
+Routine called: GOTO
+Routine called: PUT-BALLOON
+Routine called: LKP
+Routine called: GOTO
+Routine called: QUEUE
+Routine called: PUT-BALLOON
+Routine called: GOTO
+Routine called: PUT-BALLOON
+
+ ** WARNING Atomic argument to routine assumed constant - I-BALLOON
+
+ ** WARNING Atomic argument to routine assumed constant - I-BURNUP
+
+ ** WARNING Atomic argument to routine assumed constant - I-BALLOON
+
+ ** WARNING Atomic argument to routine assumed constant - I-GNOME
+
+Code length: 2 bytes.
+Compilation time: 0.24764001E-1 seconds.
+Compiling routine: DECLINE-AND-FALL
+Routine called: QUEUE
+Global reference: BINF-FLAG
+Routine called: GOTO
+Routine called: INT
+Routine called: GOTO
+Routine called: PUT-BALLOON
+Routine called: LKP
+Routine called: GOTO
+Routine called: PUT-BALLOON
+
+ ** WARNING Atomic argument to routine assumed constant - I-BALLOON
+
+ ** WARNING Atomic argument to routine assumed constant - I-BALLOON
+
+Code length: 2 bytes.
+Compilation time: 0.18844008E-1 seconds.
+Compiling routine: BCONTENTS
+Code length: 0 bytes.
+Compilation time: 0.13060003 seconds.
+Compiling routine: WIRE-FCN
+Routine called: BCONTENTS
+Routine called: INT
+Global reference: BTIE-FLAG
+Routine called: QUEUE
+
+ ** WARNING Atomic argument to routine assumed constant - I-BALLOON
+
+ ** WARNING Atomic argument to routine assumed constant - I-BALLOON
+
+Code length: 0 bytes.
+Compilation time: 0.17892003E-1 seconds.
+Compiling routine: I-BURNUP
+Code length: 1 bytes.
+Compilation time: 0.40159821E-2 seconds.
+Compiling routine: SAFE-ROOM-FCN
+Code length: 1 bytes.
+Compilation time: 0.65920352E-2 seconds.
+Compiling routine: SAFE-FCN
+Global reference: SAFE-FLAG
+Code length: 0 bytes.
+Compilation time: 0.11831998E-1 seconds.
+Compiling routine: BRICK-FCN
+Routine called: JIGS-UP
+Code length: 0 bytes.
+Compilation time: 0.33159852E-2 seconds.
+Compiling routine: FUSE-FCN
+Routine called: QUEUE
+
+ ** WARNING Atomic argument to routine assumed constant - I-FUSE
+Code length: 0 bytes.
+Compilation time: 0.69720149E-2 seconds.
+Compiling routine: I-FUSE
+Routine called: MUNG-ROOM
+Routine called: JIGS-UP
+Routine called: QUEUE
+Routine called: QUEUE
+
+ ** WARNING Atomic argument to routine assumed constant - I-SAFE
+
+ ** WARNING Atomic argument to routine assumed constant - I-SAFE
+Code length: 2 bytes.
+Compilation time: 0.22540032E-1 seconds.
+Compiling routine: I-SAFE
+Routine called: JIGS-UP
+Routine called: QUEUE
+Routine called: MUNG-ROOM
+
+ ** WARNING Atomic argument to routine assumed constant - I-LEDGE
+
+Code length: 0 bytes.
+Compilation time: 0.91319680E-2 seconds.
+Compiling routine: I-LEDGE
+Global reference: BTIE-FLAG
+Routine called: INT
+Routine called: INT
+Routine called: JIGS-UP
+Routine called: JIGS-UP
+Routine called: MUNG-ROOM
+
+ ** WARNING Atomic argument to routine assumed constant - I-BALLOON
+
+ ** WARNING Atomic argument to routine assumed constant - I-BURNUP
+
+Code length: 1 bytes.
+Compilation time: 0.15255987E-1 seconds.
+Compiling routine: LEDGE-FCN
+Code length: 1 bytes.
+Compilation time: 0.57080388E-2 seconds.
+Compiling routine: BLAST
+Code length: 0 bytes.
+Compilation time: 0.25960206E-2 seconds.
+Compiling routine: I-GNOME
+Routine called: QUEUE
+
+ ** WARNING Atomic argument to routine assumed constant - I-GNOME
+
+Code length: 0 bytes.
+Compilation time: 0.89800357E-2 seconds.
+Compiling routine: GNOME-FCN
+Routine called: BOMB?
+Routine called: INT
+Routine called: INT
+Routine called: REMOVE-CAREFULLY
+Routine called: QUEUE
+
+ ** WARNING Atomic argument to routine assumed constant - I-GNOME
+
+ ** WARNING Atomic argument to routine assumed constant - I-NERVOUS
+
+ ** WARNING Atomic argument to routine assumed constant - I-NERVOUS
+
+Code length: 0 bytes.
+Compilation time: 0.21280050E-1 seconds.
+Compiling routine: REMOVE-CAREFULLY
+Routine called: LIT?
+Code length: 2 bytes.
+Compilation time: 0.35160183E-2 seconds.
+Compiling routine: I-NERVOUS
+Code length: 0 bytes.
+Compilation time: 0.26519894E-2 seconds.
+Compiling routine: PURPLE-BOOK-FCN
+Routine called: PERFORM
+Code length: 0 bytes.
+Compilation time: 0.48360228E-2 seconds.
+Compiling routine: HEAD-FCN
+Routine called: JIGS-UP
+Code length: 0 bytes.
+Compilation time: 0.79279541E-2 seconds.
+Compiling routine: CRYPT-ANTEROOM-FCN
+Code length: 1 bytes.
+Compilation time: 0.77160000E-2 seconds.
+Compiling routine: CRYPT-ROOM-FCN
+Routine called: LIT?
+Routine called: DIM-DOOR-APPEARS
+Routine called: LIT?
+Routine called: DIM-DOOR-APPEARS
+Code length: 2 bytes.
+Compilation time: 0.14923989E-1 seconds.
+Compiling routine: DIM-DOOR-APPEARS
+Code length: 0 bytes.
+Compilation time: 0.31239986E-2 seconds.
+Compiling routine: CRYPT-OBJECT
+Code length: 0 bytes.
+Compilation time: 0.57599544E-2 seconds.
+Compiling routine: CRYPT-DOOR-FCN
+Routine called: OPEN-CLOSE
+Code length: 0 bytes.
+Compilation time: 0.48400163E-2 seconds.
+Compiling routine: TOMB-PSEUDO
+Routine called: PERFORM
+Code length: 0 bytes.
+Compilation time: 0.33320188E-2 seconds.
+Compiling routine: DIM-DOOR-FCN
+Routine called: OPEN-CLOSE
+Code length: 0 bytes.
+Compilation time: 0.87280273E-2 seconds.
+Compiling routine: REPELLENT-FCN
+Global reference: SPRAY-USED?
+Routine called: QUEUE
+
+ ** WARNING Atomic argument to routine assumed constant - I-SPRAY
+
+Code length: 0 bytes.
+Compilation time: 0.16008019E-1 seconds.
+Compiling routine: I-SPRAY
+Code length: 0 bytes.
+Compilation time: 0.22599697E-2 seconds.
+Compiling routine: ZORK3-FCN
+Routine called: FINISH
+Routine called: JIGS-UP
+Code length: 1 bytes.
+Compilation time: 0.12476402 seconds.
+Compiling routine: I-BUCKET
+Code length: 0 bytes.
+Compilation time: 0.15079975E-2 seconds.
+Compiling routine: WATER-FCN
+Routine called: PERFORM
+Global reference: PRSI
+Routine called: PUDDLE
+Routine called: PUDDLE
+Routine called: ITAKE
+Routine called: HELD?
+Routine called: PUDDLE
+Code length: 3 bytes.
+Compilation time: 0.53664028E-1 seconds.
+Compiling routine: PUDDLE
+Code length: 1 bytes.
+Compilation time: 0.28759837E-2 seconds.
+Compiling routine: BUCKET-FCN
+Routine called: QUEUE
+Routine called: JIGS-UP
+Routine called: PASS-THE-BUCKET
+Routine called: QUEUE
+Routine called: PASS-THE-BUCKET
+
+ ** WARNING Atomic argument to routine assumed constant - I-BUCKET
+
+ ** WARNING Atomic argument to routine assumed constant - I-BUCKET
+
+Code length: 1 bytes.
+Compilation time: 0.25039970E-1 seconds.
+Compiling routine: PASS-THE-BUCKET
+Routine called: GOTO
+Code length: 1 bytes.
+Compilation time: 0.39719939E-2 seconds.
+Compiling routine: POSTS-ROOM-FCN
+Code length: 1 bytes.
+Compilation time: 0.60439705E-2 seconds.
+Compiling routine: EATME-FCN
+Routine called: GOTO
+Routine called: CAKE-CRUMBLE
+Code length: 2 bytes.
+Compilation time: 0.12517601 seconds.
+Compiling routine: CAKE-CRUMBLE
+Code length: 1 bytes.
+Compilation time: 0.68039894E-2 seconds.
+Compiling routine: CAKE-FCN
+Global reference: PRSI
+Routine called: PERFORM
+Routine called: ICEBOOM
+Routine called: GOTO
+Routine called: JIGS-UP
+Routine called: ICEBOOM
+Routine called: CAKE-CRUMBLE
+Code length: 2 bytes.
+Compilation time: 0.48084020E-1 seconds.
+Compiling routine: CANDY-FCN
+Code length: 0 bytes.
+Compilation time: 0.84280371E-2 seconds.
+Compiling routine: POOL-FCN
+Routine called: JIGS-UP
+Code length: 0 bytes.
+Compilation time: 0.52319765E-2 seconds.
+Compiling routine: FLASK-FCN
+Routine called: MUNG-ROOM
+Routine called: JIGS-UP
+Routine called: JIGS-UP
+Code length: 0 bytes.
+Compilation time: 0.14927983E-1 seconds.
+Compiling routine: PLEAK
+Routine called: PICK-ONE
+Code length: 0 bytes.
+Compilation time: 0.61799883E-2 seconds.
+Compiling routine: ICEBOOM
+Routine called: MUNG-ROOM
+Routine called: JIGS-UP
+Code length: 0 bytes.
+Compilation time: 0.31000375E-2 seconds.
+Compiling routine: MAGNET-ROOM-FCN
+Global reference: CAROUSEL-ZOOM-FLAG
+Routine called: JIGS-UP
+Code length: 1 bytes.
+Compilation time: 0.10551989E-1 seconds.
+Compiling routine: MAGNET-ROOM-EXIT
+Global reference: CAROUSEL-FLIP-FLAG
+Code length: 0 bytes.
+Compilation time: 0.12765198 seconds.
+Compiling routine: BUTTONS
+Routine called: JIGS-UP
+Global reference: CAROUSEL-ZOOM-FLAG
+ ** WARNING - Non-predicate jump flushed SET
+Code length: 0 bytes.
+Compilation time: 0.23692011E-1 seconds.
+Compiling routine: SPHERE-FCN
+Routine called: GOTO
+Routine called: QUEUE
+Routine called: JIGS-UP
+Routine called: PALANTIR
+
+ ** WARNING Atomic argument to routine assumed constant - I-SPHERE
+
+Code length: 1 bytes.
+Compilation time: 0.15748023E-1 seconds.
+Compiling routine: I-SPHERE
+Routine called: MUNG-ROOM
+Routine called: JIGS-UP
+Code length: 0 bytes.
+Compilation time: 0.43839812E-2 seconds.
+Compiling routine: IN-CAGE-FCN
+Global reference: CAGE-SOLVE-FLAG
+Code length: 1 bytes.
+Compilation time: 0.24000406E-2 seconds.
+Compiling routine: ROBOT-FCN
+Routine called: INT
+Routine called: GOTO
+Global reference: PRSO
+
+ ** WARNING Atomic argument to routine assumed constant - I-SPHERE
+
+Code length: 1 bytes.
+Compilation time: 0.38947999E-1 seconds.
+Compiling routine: BILLS-OBJECT
+Code length: 0 bytes.
+Compilation time: 0.54560303E-2 seconds.
+Compiling routine: BKLEAVEE
+Routine called: HELD?
+Routine called: HELD?
+Code length: 1 bytes.
+Compilation time: 0.47039985E-2 seconds.
+Compiling routine: BKLEAVEW
+Routine called: BKLEAVEE
+Code length: 0 bytes.
+Compilation time: 0.14919638E-2 seconds.
+Compiling routine: DEPOSITORY-FCN
+Routine called: LKP
+Code length: 1 bytes.
+Compilation time: 0.24600028E-2 seconds.
+Compiling routine: TELLER-ROOM
+Code length: 1 bytes.
+Compilation time: 0.72120428E-2 seconds.
+Compiling routine: SCOL-OBJECT
+Routine called: V-THROUGH
+Code length: 1 bytes.
+Compilation time: 0.12590402 seconds.
+Compiling routine: GET-WALL
+Code length: 2 bytes.
+Compilation time: 0.29720067E-2 seconds.
+Compiling routine: SCOLWALL
+Routine called: GET-WALL
+Routine called: SCOL-OBJECT
+Code length: 0 bytes.
+Compilation time: 0.38560032E-2 seconds.
+Compiling routine: V-THROUGH
+Routine called: PERFORM
+Routine called: SCOL-GO
+Routine called: SCOL-GO
+Routine called: GET-WALL
+Routine called: SCOL-OBJ
+Routine called: SCOL-THROUGH
+Routine called: PICK-ONE
+Code length: 2 bytes.
+Compilation time: 0.24631977E-1 seconds.
+Compiling routine: SCOL-GO
+Routine called: SCOL-OBJ
+Routine called: SCOL-THROUGH
+Code length: 1 bytes.
+Compilation time: 0.33240318E-2 seconds.
+Compiling routine: SCOL-OBJ
+Routine called: QUEUE
+
+ ** WARNING Atomic argument to routine assumed constant - I-CURTAIN
+
+Code length: 3 bytes.
+Compilation time: 0.80000162E-2 seconds.
+Compiling routine: SCOL-THROUGH
+Routine called: QUEUE
+Routine called: GOTO
+
+ ** WARNING Atomic argument to routine assumed constant - I-CURTAIN
+
+Code length: 2 bytes.
+Compilation time: 0.43039917E-2 seconds.
+Compiling routine: I-CURTAIN
+Routine called: JIGS-UP
+Global reference: ZGNOME-FLAG
+Routine called: QUEUE
+
+ ** WARNING Atomic argument to routine assumed constant - I-ZGNOME
+
+Code length: 0 bytes.
+Compilation time: 0.98159909E-2 seconds.
+Compiling routine: I-ZGNOME
+Routine called: QUEUE
+
+ ** WARNING Atomic argument to routine assumed constant - I-ZGNOME-OUT
+
+Code length: 0 bytes.
+Compilation time: 0.96319913E-2 seconds.
+Compiling routine: ZGNOME-FCN
+Routine called: INT
+Routine called: GOTO
+Routine called: BOMB?
+Routine called: INT
+Routine called: INT
+Routine called: REMOVE-CAREFULLY
+Routine called: INT
+ ** WARNING Atomic argument to routine assumed constant - I-ZGNOME-OUT
+
+ ** WARNING Atomic argument to routine assumed constant - I-ZGNOME
+
+ ** WARNING Atomic argument to routine assumed constant - I-ZGNOME-OUT
+
+ ** WARNING Atomic argument to routine assumed constant - I-ZGNOME-OUT
+
+Code length: 0 bytes.
+Compilation time: 0.28420031E-1 seconds.
+Compiling routine: I-ZGNOME-OUT
+Code length: 0 bytes.
+Compilation time: 0.39119720E-2 seconds.
+Compiling routine: BOMB?
+Routine called: INT
+ ** WARNING Atomic argument to routine assumed constant - I-FUSE
+Code length: 1 bytes.
+Compilation time: 0.50200223E-2 seconds.
+Compiling routine: HELD?
+Code length: 1 bytes.
+Compilation time: 0.11592400 seconds.
+Compiling routine: GO&LOOK
+Routine called: LIT?
+Routine called: PERFORM
+Code length: 4 bytes.
+Compilation time: 0.47799944E-2 seconds.
+Compiling routine: TINY-ROOM-FCN
+Routine called: P-DOOR
+Routine called: PCHECK
+Code length: 1 bytes.
+Compilation time: 0.51400065E-2 seconds.
+Compiling routine: DREARY-ROOM-FCN
+Routine called: P-DOOR
+Routine called: PCHECK
+Code length: 1 bytes.
+Compilation time: 0.53119659E-2 seconds.
+Compiling routine: PCHECK
+Routine called: PLID
+Routine called: HELD?
+Global reference: MUD-FLAG
+Code length: 1 bytes.
+Compilation time: 0.69400072E-2 seconds.
+Compiling routine: P-DOOR
+Global reference: PLOOK-FLAG
+Global reference: MUD-FLAG
+Global reference: MATOBJ
+Code length: 4 bytes.
+Compilation time: 0.95840096E-2 seconds.
+Compiling routine: PLID
+Code length: 2 bytes.
+Compilation time: 0.21760463E-2 seconds.
+Compiling routine: PKH
+Code length: 2 bytes.
+Compilation time: 0.33800005E-2 seconds.
+Compiling routine: PKH-FCN
+Routine called: LIT?
+Routine called: PLID
+Routine called: PKH
+Routine called: PKH
+Global reference: MUD-FLAG
+Code length: 2 bytes.
+Compilation time: 0.24619996E-1 seconds.
+Compiling routine: PLID-FCN
+Code length: 0 bytes.
+Compilation time: 0.10267972E-1 seconds.
+Compiling routine: ROOM?
+Code length: 2 bytes.
+Compilation time: 0.32879710E-2 seconds.
+Compiling routine: PALANTIR
+Routine called: PALANTIR-LOOK
+Code length: 0 bytes.
+Compilation time: 0.79399943E-2 seconds.
+Compiling routine: DEAD-PALANTIR
+Routine called: PALANTIR-LOOK
+Routine called: FINISH
+Routine called: FINISH
+Routine called: GOTO
+Code length: 2 bytes.
+Compilation time: 0.41383981E-1 seconds.
+Compiling routine: GLOBAL-PALANTIRS
+Routine called: DEAD-PALANTIR
+Code length: 0 bytes.
+Compilation time: 0.52840113E-2 seconds.
+Compiling routine: PALANTIR-LOOK
+Routine called: ROOM?
+Routine called: LIT?
+Routine called: SEE-INSIDE?
+Routine called: GO&LOOK
+Code length: 4 bytes.
+Compilation time: 0.17527997E-1 seconds.
+Compiling routine: PWINDOW-FCN
+Routine called: GO&LOOK
+Routine called: GO&LOOK
+Code length: 0 bytes.
+Compilation time: 0.89240074E-2 seconds.
+Compiling routine: PDOOR-FCN
+Routine called: PLID
+Global reference: PUNLOCK-FLAG
+Routine called: OPEN-CLOSE
+Code length: 1 bytes.
+Compilation time: 0.36527991E-1 seconds.
+Compiling routine: PKEY-FCN
+Global reference: PUNLOCK-FLAG
+Routine called: PERFORM
+Routine called: PERFORM
+Code length: 0 bytes.
+Compilation time: 0.58479905E-2 seconds.
+Compiling routine: PLACE-MAT-FCN
+Code length: 0 bytes.
+Compilation time: 0.12775999 seconds.
+Compiling routine: WELL-FCN
+Code length: 0 bytes.
+Compilation time: 0.53319931E-2 seconds.
+Compiling routine: MATCH-FCN
+Routine called: QUEUE
+Routine called: QUEUE
+
+ ** WARNING Atomic argument to routine assumed constant - I-MATCH
+
+ ** WARNING Atomic argument to routine assumed constant - I-MATCH
+
+Code length: 0 bytes.
+Compilation time: 0.18539965E-1 seconds.
+Compiling routine: I-MATCH
+Code length: 0 bytes.
+Compilation time: 0.23080110E-2 seconds.
+Compiling routine: LANTERN
+Routine called: INT
+Routine called: INT
+Routine called: INT
+ ** WARNING Atomic argument to routine assumed constant - I-LANTERN
+
+ ** WARNING Atomic argument to routine assumed constant - I-LANTERN
+
+ ** WARNING Atomic argument to routine assumed constant - I-LANTERN
+
+Code length: 0 bytes.
+Compilation time: 0.18624007E-1 seconds.
+Compiling routine: LIGHT-INT
+ ** SET/SETG of variable argument noted: <SETG .TBLNAM <REST .TBL 4>>
+
+Routine called: QUEUE
+Routine called: HELD?
+Code length: 5 bytes.
+Compilation time: 0.10644018E-1 seconds.
+Compiling routine: RIDDLE-ROOM-FCN
+Routine called: SCORE-UPD
+Code length: 1 bytes.
+Compilation time: 0.16920030E-1 seconds.
+Compiling routine: RIDDLE-DOOR-FCN
+Code length: 0 bytes.
+Compilation time: 0.99959969E-2 seconds.
+Compiling routine: GRUE-FUNCTION
+Code length: 0 bytes.
+Compilation time: 0.11763989E-1 seconds.
+Compiling routine: ZORKMID-FUNCTION
+Code length: 0 bytes.
+Compilation time: 0.52599906E-2 seconds.
+Compiling routine: GROUND-FCN
+Routine called: PERFORM
+Code length: 0 bytes.
+Compilation time: 0.12382793 seconds.
+Compiling routine: RIDDLE-PSEUDO
+Code length: 0 bytes.
+Compilation time: 0.31279325E-2 seconds.
+Compiling routine: MAGIC-ACTOR
+Global reference: SPELL?
+Routine called: ZMEMQB
+Routine called: JIGS-UP
+Routine called: JIGS-UP
+Routine called: INFESTED?
+Routine called: FORCE-FIGHT
+Routine called: RANDOM-WALK
+Routine called: INFESTED?
+Routine called: RANDOM-WALK
+Code length: 1 bytes.
+Compilation time: 0.69200038E-1 seconds.
+Compiling routine: CRETIN
+Routine called: PERFORM
+Routine called: JIGS-UP
+Code length: 0 bytes.
+Compilation time: 0.19072055E-1 seconds.
+Compiling routine: RANDOM-WALK
+Routine called: PERFORM
+Code length: 5 bytes.
+Compilation time: 0.12484073E-1 seconds.
+Compiling routine: FORCE-FIGHT
+Routine called: FIND-IN
+Routine called: PERFORM
+Code length: 2 bytes.
+Compilation time: 0.51560401E-2 seconds.
+Compiling routine: FIND-IN
+Code length: 3 bytes.
+Compilation time: 0.37959814E-2 seconds.
+Compiling routine: DWINDOW-DESC
+Global reference: DIAMOND-SOLVE
+Code length: 0 bytes.
+Compilation time: 0.12489593 seconds.
+Compiling routine: DWINDOW-FCN
+Routine called: DWINDOW-DESC
+Code length: 0 bytes.
+Compilation time: 0.86599588E-2 seconds.
+Compiling routine: DIAMOND-MOTION
+Global reference: DIAMOND-SOLVE
+Routine called: DWINDOW-DESC
+Routine called: DWINDOW-DESC
+Routine called: SCORE-UPD
+Routine called: GOTO
+Routine called: DIAMOND-LOSS
+Routine called: DIAMOND-LOSS
+Routine called: GOTO
+Code length: 4 bytes.
+Compilation time: 0.41311979E-1 seconds.
+Compiling routine: DIAMOND-LOSS
+Routine called: GOTO
+Code length: 0 bytes.
+Compilation time: 0.55160522E-2 seconds.
+Compiling routine: CERBERUS-FCN
+Routine called: HELLO?
+Global reference: CERBERUS-LEASHED
+Routine called: JIGS-UP
+Code length: 0 bytes.
+Compilation time: 0.39340019E-1 seconds.
+Compiling routine: COLLAR-FCN
+Routine called: JIGS-UP
+Routine called: PERFORM
+Code length: 0 bytes.
+Compilation time: 0.66959857E-2 seconds.
+Compiling routine: GLACIER-FCN
+Code length: 0 bytes.
+Compilation time: 0.32559633E-2 seconds.
+Compiling routine: GLACIER-ROOM-FCN
+Global reference: ICE-MELTED
+Code length: 1 bytes.
+Compilation time: 0.53080320E-2 seconds.
+Compiling routine: DRAGON-FCN
+Routine called: QUEUE
+Routine called: HELLO?
+Routine called: PICK-ONE
+Routine called: BOMB?
+
+ ** WARNING Atomic argument to routine assumed constant - I-DRAGON
+
+Code length: 0 bytes.
+Compilation time: 0.31548023E-1 seconds.
+Compiling routine: HELLO?
+Code length: 1 bytes.
+Compilation time: 0.83039999E-2 seconds.
+Compiling routine: FIND-TARGET
+Code length: 5 bytes.
+Compilation time: 0.75119733E-2 seconds.
+Compiling routine: I-DRAGON
+Routine called: DRAGON-LEAVES
+Routine called: JIGS-UP
+Routine called: JIGS-UP
+Routine called: JIGS-UP
+Routine called: DRAGON-LEAVES
+Routine called: FIND-TARGET
+Routine called: DRAGON-LEAVES
+Routine called: DRAGON-LEAVES
+Routine called: INT
+Routine called: SCORE-UPD
+Routine called: INT
+ ** WARNING Atomic argument to routine assumed constant - I-DRAGON
+
+ ** WARNING Atomic argument to routine assumed constant - I-DRAGON
+
+Code length: 1 bytes.
+Compilation time: 0.49731969E-1 seconds.
+Compiling routine: DRAGON-LEAVES
+Routine called: INT
+ ** WARNING Atomic argument to routine assumed constant - I-DRAGON
+
+Code length: 0 bytes.
+Compilation time: 0.25600194E-2 seconds.
+Compiling routine: I-GARDEN
+Routine called: PICK-ONE
+Routine called: JIGS-UP
+Routine called: INT
+ ** WARNING Atomic argument to routine assumed constant - I-GARDEN
+
+Code length: 0 bytes.
+Compilation time: 0.14398789 seconds.
+Compiling routine: GARDEN-ROOM-FCN
+Routine called: QUEUE
+
+ ** WARNING Atomic argument to routine assumed constant - I-GARDEN
+
+Code length: 1 bytes.
+Compilation time: 0.40040016E-2 seconds.
+Compiling routine: GLOBAL-UNICORN-FCN
+Code length: 0 bytes.
+Compilation time: 0.79680681E-2 seconds.
+Compiling routine: UNICORN-FCN
+Routine called: HELLO?
+Code length: 0 bytes.
+Compilation time: 0.12984037E-1 seconds.
+Compiling routine: GAZEBO-FCN
+Routine called: PERFORM
+Routine called: PERFORM
+Code length: 0 bytes.
+Compilation time: 0.86319446E-2 seconds.
+Compiling routine: CHEST-FCN
+Routine called: V-OPEN
+Routine called: PERFORM
+Code length: 0 bytes.
+Compilation time: 0.10079979E-1 seconds.
+Compiling routine: PRINCESS-FCN
+Routine called: INT
+Global reference: PRFOLLOW
+Routine called: PERFORM
+Routine called: JIGS-UP
+Routine called: HELLO?
+Routine called: QUEUE
+
+ ** WARNING Atomic argument to routine assumed constant - I-PRINCESS
+
+ ** WARNING Atomic argument to routine assumed constant - I-PRINCESS
+
+Code length: 1 bytes.
+Compilation time: 0.33588051E-1 seconds.
+Compiling routine: I-PRINCESS
+Routine called: INT
+Routine called: QUEUE
+Routine called: QUEUE
+
+ ** WARNING Atomic argument to routine assumed constant - I-PRINCESS
+
+ ** WARNING Atomic argument to routine assumed constant - I-UNICORN
+
+ ** WARNING Atomic argument to routine assumed constant - I-PRINCESS
+
+Code length: 3 bytes.
+Compilation time: 0.15548801 seconds.
+Compiling routine: I-UNICORN
+Routine called: SCORE-OBJ
+Code length: 0 bytes.
+Compilation time: 0.90960264E-2 seconds.
+Compiling routine: MENHIR-ROOM-FCN
+Routine called: DESCRIBE-MENHIR
+Routine called: DESCRIBE-MENHIR
+Code length: 1 bytes.
+Compilation time: 0.86240768E-2 seconds.
+Compiling routine: DESCRIBE-MENHIR
+Code length: 0 bytes.
+Compilation time: 0.14111995E-1 seconds.
+Compiling routine: MENHIR-FCN
+Global reference: MENHIR-POSITION
+Code length: 0 bytes.
+Compilation time: 0.21759986E-1 seconds.
+Compiling routine: DOOR-KEEPER-FCN
+Global reference: GUARDIAN-FED
+Routine called: BOMB?
+Code length: 0 bytes.
+Compilation time: 0.20715951E-1 seconds.
+Compiling routine: WIZ-DOOR-FCN
+Global reference: WIZ-DOOR-FLAG
+Routine called: OPEN-CLOSE
+Code length: 0 bytes.
+Compilation time: 0.14845609 seconds.
+Compiling routine: GUARDIAN-ROOM-FCN
+Code length: 1 bytes.
+Compilation time: 0.13012051E-1 seconds.
+Compiling routine: WORKSHOP-FCN
+Code length: 1 bytes.
+Compilation time: 0.48040151E-2 seconds.
+Compiling routine: ARCANA-PSEUDO
+Code length: 0 bytes.
+Compilation time: 0.33479928E-2 seconds.
+Compiling routine: TROPHY-PSEUDO
+Code length: 0 bytes.
+Compilation time: 0.47680139E-2 seconds.
+Compiling routine: STAND-FCN
+Routine called: V-PUT
+Code length: 0 bytes.
+Compilation time: 0.14819979E-1 seconds.
+Compiling routine: IN-AQUARIUM-FCN
+Routine called: JIGS-UP
+Routine called: JIGS-UP
+Code length: 1 bytes.
+Compilation time: 0.13372063E-1 seconds.
+Compiling routine: AQUARIUM-FCN
+Routine called: PERFORM
+Routine called: JIGS-UP
+Routine called: BOMB?
+Routine called: INT
+Routine called: JIGS-UP
+
+ ** WARNING Atomic argument to routine assumed constant - I-FUSE
+Code length: 1 bytes.
+Compilation time: 0.36855936E-1 seconds.
+Compiling routine: SERPENT-FCN
+Routine called: JIGS-UP
+Code length: 0 bytes.
+Compilation time: 0.97240209E-2 seconds.
+Compiling routine: DEAD-SERPENT-FCN
+Code length: 0 bytes.
+Compilation time: 0.39039850E-2 seconds.
+Compiling routine: GENIE-FCN
+Routine called: GENIE-LEAVES
+Routine called: GENIE-LEAVES
+Routine called: GENIE-LEAVES
+Routine called: GENIE-LEAVES
+Routine called: GENIE-LEAVES
+Routine called: GENIE-LEAVES
+Routine called: GENIE-LEAVES
+Routine called: GENIE-LEAVES
+Routine called: GENIE-LEAVES
+Routine called: JIGS-UP
+Routine called: REMOVE-CAREFULLY
+Routine called: SCORE-UPD
+Routine called: CASE-WORTH
+Routine called: BOMB?
+Routine called: GENIE-LEAVES
+Routine called: REMOVE-CAREFULLY
+Code length: 2 bytes.
+Compilation time: 0.94467997E-1 seconds.
+Compiling routine: GENIE-LEAVES
+Code length: 1 bytes.
+Compilation time: 0.27400255E-2 seconds.
+Compiling routine: CASE-WORTH
+Code length: 2 bytes.
+Compilation time: 0.33680200E-2 seconds.
+Compiling routine: PENTAGRAM-FCN
+Code length: 1 bytes.
+Compilation time: 0.86920261E-2 seconds.
+Compiling routine: WIZARD-FCN
+Routine called: REMOVE-CAREFULLY
+Routine called: BOMB?
+Routine called: HELLO?
+Routine called: QUEUE
+Routine called: RANDOM-WALK
+
+ ** WARNING Atomic argument to routine assumed constant - MAGIC-ACTOR
+
+ ** WARNING Atomic argument to routine assumed constant - I-WIZARD
+
+Code length: 1 bytes.
+Compilation time: 0.15492796 seconds.
+Compiling routine: I-WIZARD
+Routine called: QUEUE
+Global reference: DEAD
+Global reference: SPELL?
+Routine called: JIGS-UP
+Routine called: JIGS-UP
+Routine called: INT
+Routine called: QUEUE
+Routine called: JIGS-UP
+Routine called: JIGS-UP
+Routine called: RANDOM-WALK
+Routine called: ROB
+Routine called: PICK-ONE
+
+ ** WARNING Atomic argument to routine assumed constant - I-WIZARD
+
+ ** WARNING Atomic argument to routine assumed constant - I-WIZARD
+
+ ** WARNING Atomic argument to routine assumed constant - MAGIC-ACTOR
+
+ ** WARNING Atomic argument to routine assumed constant - I-WIZARD
+
+Code length: 4 bytes.
+Compilation time: 0.25069999 seconds.
+Compiling routine: ROB
+Routine called: RIPOFF
+Code length: 5 bytes.
+Compilation time: 0.41199922E-2 seconds.
+Compiling routine: RIPOFF
+Code length: 2 bytes.
+Compilation time: 0.51319599E-2 seconds.
+Compiling routine: WIZARD-CASE-FCN
+Routine called: ROB
+Code length: 0 bytes.
+Compilation time: 0.13720035E-1 seconds.
+Compiling routine: WAND-FCN
+Routine called: JIGS-UP
+Routine called: JIGS-UP
+Global reference: WAND-ON
+Routine called: QUEUE
+
+ ** WARNING Atomic argument to routine assumed constant - I-WAND
+Code length: 0 bytes.
+Compilation time: 0.35807967E-1 seconds.
+Compiling routine: I-WAND
+Code length: 0 bytes.
+Compilation time: 0.88000297E-3 seconds.
+Compiling routine: WIZARD-QUARTERS-FCN
+Code length: 3 bytes.
+Compilation time: 0.68920850E-2 seconds.
+Compiling routine: BRIDGE-FCN
+Routine called: PERFORM
+Routine called: JIGS-UP
+Code length: 0 bytes.
+Compilation time: 0.56720972E-2 seconds.
+Compiling routine: STREAM-FCN
+Code length: 0 bytes.
+Compilation time: 0.54119825E-2 seconds.
+Compiling routine: CHASM-FCN
+Code length: 0 bytes.
+Compilation time: 0.13030397 seconds.
+Compiling routine: PATH-OBJECT
+Code length: 0 bytes.
+Compilation time: 0.53160190E-2 seconds.
+Compiling routine: TUNNEL-OBJECT
+Routine called: PERFORM
+Routine called: PATH-OBJECT
+Code length: 0 bytes.
+Compilation time: 0.44800043E-2 seconds.
+Compiling routine: STALA-PSEUDO
+Code length: 0 bytes.
+Compilation time: 0.43079853E-2 seconds.
+Compiling routine: MOSS-FCN
+Code length: 0 bytes.
+Compilation time: 0.43159723E-2 seconds.
+Compiling routine: ROSE-BUSH-FCN
+Code length: 0 bytes.
+Compilation time: 0.43880939E-2 seconds.
+Compiling routine: TOP-ETCHINGS-F
+Code length: 0 bytes.
+Compilation time: 0.60559511E-2 seconds.
+Compiling routine: BOTTOM-ETCHINGS-F
+Code length: 0 bytes.
+Compilation time: 0.49439668E-2 seconds.
+Compiling routine: CUBE-F
+Code length: 0 bytes.
+Compilation time: 0.50240755E-2 seconds.
+ ** Warning, Undefined Routine: T
+ ** Warning, Undefined Routine: THIS-IT?
+ ** Warning, Undefined Routine: THIS-IT?
+Vocabulary: 628
+Prepositions: 18
+         ACROSS
+         AROUND
+         AT
+         AWAY
+         BEHIND
+         DOWN
+         FOR
+         FROM
+         IN
+         OFF
+         ON
+         OUT
+         OVER
+         THROUGH
+         TO
+         UNDER
+         UP
+         WITH
+Objects: 244
+         ADVENTURER
+         ALICE-TABLE
+         AQUARIUM
+         AQUARIUM-ROOM
+         ARCANA
+         BALLOON
+         BALLOON-LABEL
+         BANK-BROCHURE
+         BANK-ENTRANCE
+         BAT
+         BILLS
+         BLESSINGS
+         BLUE-BOOK
+         BLUE-ICING
+         BOTTOM-ETCHINGS
+         BRAIDED-WIRE
+         BRICK
+         BRIDGE
+         BROKEN-CASE
+         BROKEN-LAMP
+         BUCKET
+         CAGE
+         CAGE-ROOM
+         CANDY
+         CARD
+         CAROUSEL-ROOM
+         CERBERUS
+         CERBERUS-ROOM
+         CHASM
+         CHEST
+         CLOTH-BAG
+         COBWEBBY-CORRIDOR
+         COIN
+         COLLAR
+         COOL-ROOM
+         CROWN
+         CRYPT
+         CRYPT-ANTEROOM
+         CRYPT-DOOR
+         CRYPT-ROOM
+         CUBE
+         CURTAIN
+         DARK-TUNNEL
+         DEAD-BALLOON
+         DEAD-DRAGON
+         DEAD-PALANTIR-1
+         DEAD-PALANTIR-2
+         DEAD-PALANTIR-3
+         DEAD-PALANTIR-4
+         DEAD-SERPENT
+         DEEP-FORD
+         DEGREE
+         DEPOSITORY
+         DIAMOND-1
+         DIAMOND-2
+         DIAMOND-3
+         DIAMOND-4
+         DIAMOND-5
+         DIAMOND-6
+         DIAMOND-7
+         DIAMOND-8
+         DIAMOND-9
+         DIM-DOOR
+         DOOR-KEEPER
+         DRAGON
+         DRAGON-LAIR
+         DRAGON-ROOM
+         DREARY-ROOM
+         DWINDOW
+         EAST-WALL
+         EAT-ME-CAKE
+         EXPLOSION
+         FLASK
+         FOOT-BRIDGE
+         FORMAL-GARDEN
+         FRESCO-ROOM
+         FUSE
+         GARDEN-NORTH
+         GAZEBO
+         GAZEBO-ROOM
+         GAZEBO-TABLE
+         GENIE
+         GLACIER-ROOM
+         GLOBAL-CERBERUS
+         GLOBAL-MENHIR
+         GLOBAL-OBJECTS
+         GLOBAL-PALANTIR
+         GLOBAL-PRINCESS
+         GLOBAL-UNICORN
+         GLOBAL-WATER
+         GLOBAL-WIZARD-CASE
+         GNOME
+         GNOME-OF-ZURICH
+         GOLD-KEY
+         GREAT-CAVERN
+         GREEN-BOOK
+         GROUND
+         GRUE
+         GUARDIAN-ROOM
+         HANDS
+         HEADS
+         HOOK-1
+         HOOK-2
+         ICE
+         IN-AQUARIUM
+         IN-CAGE
+         INSIDE-BARROW
+         IRON-BOX
+         IT
+         KENNEL
+         KEY
+         KEYHOLE-1
+         KEYHOLE-2
+         LAMP
+         LAVA-ROOM
+         LAVA-TUBE
+         LEAK
+         LEDGE-1
+         LEDGE-2
+         LEDGE-TUNNEL
+         LETTER-OPENER
+         LIBRARY
+         LID-1
+         LID-2
+         LOCAL-GLOBALS
+         MACHINE-ROOM
+         MAGNET-ROOM
+         MANGLED-CAGE
+         MARBLE-HALL
+         MATCH
+         ME
+         MENHIR
+         MENHIR-ROOM
+         MOSS
+         NARROW-TUNNEL
+         NEWSPAPER
+         NORTH-WALL
+         OFFICE
+         ORANGE-ICING
+         PALANTIR-1
+         PALANTIR-2
+         PALANTIR-3
+         PALANTIR-4
+         PATHOBJ
+         PCRACK
+         PDOOR
+         PEARL
+         PEARL-ROOM
+         PENTAGRAM
+         PENTAGRAM-ROOM
+         PLACE-MAT
+         POOL
+         POOL-ROOM
+         PORTRAIT
+         POSTS
+         POSTS-ROOM
+         PRINCESS
+         PSEUDO-OBJECT
+         PTABLE
+         PURPLE-BOOK
+         PWINDOW
+         RAVINE-LEDGE
+         RECEPTACLE
+         RED-ICING
+         REPELLENT
+         RIBBON
+         RIDDLE-DOOR
+         RIDDLE-ROOM
+         ROBOT
+         ROBOT-LABEL
+         ROOM-8
+         ROOMS
+         ROSE
+         ROSE-BUSH
+         ROUND-BUTTON
+         RUBY
+         SAFE
+         SAFE-ROOM
+         SAILOR
+         SALTY-WATER
+         SERPENT
+         SEWL
+         SHALLOW-FORD
+         SLOT
+         SMALL-ROOM
+         SNWL
+         SOUTH-WALL
+         SQUARE-BUTTON
+         SSWL
+         STAIRS
+         STAIRWAY-TOP
+         STAMP
+         STAND-1
+         STAND-2
+         STAND-3
+         STAND-4
+         STATUETTE
+         STONE-BRIDGE
+         STREAM
+         STREAM-PATH
+         SWORD
+         SWWL
+         TEA-ROOM
+         TEAPOT
+         TELLER-EAST
+         TELLER-WEST
+         TINY-ROOM
+         TOP-ETCHINGS
+         TOPIARY-ROOM
+         TRIANGULAR-BUTTON
+         TROPHY-BOTTLES
+         TROPHY-ROOM
+         TROPHY-SWORD
+         TUNNEL
+         UNICORN
+         VAIR-1
+         VAIR-2
+         VAIR-3
+         VAIR-4
+         VAULT
+         VIEWING-EAST
+         VIEWING-WEST
+         VIOLIN
+         VOLCANO-BOTTOM
+         VOLCANO-VIEW
+         WAND
+         WANDS
+         WARNING-LABEL
+         WATER
+         WELL
+         WELL-BOTTOM
+         WELL-TOP
+         WEST-WALL
+         WHITE-BOOK
+         WISH
+         WIZ-DOOR
+         WIZARD
+         WIZARD-CASE
+         WIZARDS-QUARTERS
+         WIZARDS-WORKSHOP
+         WORKBENCH
+         WORKBENCH-ROOM
+         ZORK3
+         ZORKMID
+Properties: 28
+         P?ACTION
+         P?ADJECTIVE
+         P?CAPACITY
+         P?CROSS
+         P?DESCFCN
+         P?DOWN
+         P?EAST
+         P?FDESC
+         P?GLOBAL
+         P?IN
+         P?LAND
+         P?LDESC
+         P?NE
+         P?NORTH
+         P?NW
+         P?OUT
+         P?PSEUDO
+         P?SE
+         P?SIZE
+         P?SOUTH
+         P?STRENGTH
+         P?SW
+         P?SYNONYM
+         P?TEXT
+         P?UP
+         P?VALUE
+         P?VTYPE
+         P?WEST
+Globals: 140
+         ALWAYS-LIT
+         BALLOON-DOWNS
+         BALLOON-FLOATS
+         BALLOON-UPS
+         BANK-SOLVE-FLAG
+         BASE-SCORE
+         BASES
+         BIGFIX
+         BINF-FLAG
+         BLAB-FLAG
+         BLOC
+         BTIE-FLAG
+         BUCKET-TOP-FLAG
+         C-DEMONS
+         C-INTS
+         C-TABLE
+         CAGE-SOLVE-FLAG
+         CAROUSEL-FLIP-FLAG
+         CAROUSEL-ZOOM-FLAG
+         CERBERUS-LEASHED
+         CLOCK-WAIT
+         COPR-NOTICE
+         COPYRIGHT-YEAR
+         CRYPT-LIT?
+         DEAD
+         DEATHS
+         DIAMOND-BASE
+         DIAMOND-COUNT
+         DIAMOND-MOVES
+         DIAMOND-ROOMS
+         DIAMOND-SOLVE
+         DIDIRS
+         DIM-DOOR-FLAG
+         DRAGON-ANGER
+         DRAGON-ATTACKS
+         DUMMY
+         DWDESCS
+         EIGHT-DIRECTIONS
+         FANTASIES
+         FUMBLE-NUMBER
+         FUMBLE-PROB
+         GENIE-HOARD
+         GENIE-READY?
+         GENIE-THANKS
+         GNOME-DOOR-FLAG
+         GNOME-FLAG
+         GUARDIAN-FED
+         GWIM-DISABLE
+         HELLOS
+         HO-HUM
+         HS
+         ICE-MELTED
+         INDENTS
+         JUMPLOSS
+         L-PRSA
+         L-PRSI
+         L-PRSO
+         LAMP-TABLE
+         LIT
+         LOAD-ALLOWED
+         LOAD-MAX
+         LOW-DIRECTION
+         LUCKY
+         MATCH-COUNT
+         MATOBJ
+         MENHIR-POSITION
+         MUD-FLAG
+         MUNGED-ROOM
+         OLD-HERE
+         P-AADJ
+         P-ACLAUSE
+         P-ADJ
+         P-ADJN
+         P-ANAM
+         P-BUTS
+         P-CCSRC
+         P-CONT
+         P-DIR
+         P-GETFLAGS
+         P-GWIMBIT
+         P-INBUF
+         P-IT-LOC
+         P-IT-OBJECT
+         P-ITBL
+         P-LEN
+         P-LEXV
+         P-MATCHLEN
+         P-MERGE
+         P-NAM
+         P-NCN
+         P-OCLAUSE
+         P-OFLAG
+         P-ONEOBJ
+         P-OTBL
+         P-PRSI
+         P-PRSO
+         P-SLOCBITS
+         P-SYNTAX
+         P-TABLE
+         P-VTBL
+         P-WON
+         PLOOK-FLAG
+         PRCOUNT
+         PRDIRS
+         PRFOLLOW
+         PRSA
+         PRSI
+         PRSO
+         PUNLOCK-FLAG
+         QUOTE-FLAG
+         SAFE-FLAG
+         SCOL-ACTIVE
+         SCOL-ROOM
+         SCOL-ROOMS
+         SCOL-WALLS
+         SCORE-MAX
+         SECRET-DOOR
+         SPELL-HANDLED?
+         SPELL-HINTS
+         SPELL-NAMES
+         SPELL-STOPS
+         SPELL-USED
+         SPELL-VICTIM
+         SPELL?
+         SPRAY-USED?
+         SPRAYED?
+         SUPER-BRIEF
+         TOPIARY-MOVED
+         TOPIARY-NEAR
+         UNICORN-MSGS
+         VERBOSE
+         WAND-ON
+         WHEEEEE
+         WINNER
+         WIZ-DOOR-FLAG
+         WIZQDESCS
+         WIZQLAST
+         WON-FLAG
+         YUKS
+         ZGNOME-FLAG
+Total code length: 414 bytes.
+ZILCH finished in 13.649532 seconds."DONE"
+<QUIT>$
+
+:KILL 
+*:listf
+
+DB   Z55   
+FREE BLOCKS #0=5279 
+  0   ACTION ZAP    21 ! 12/3/2026 12:31:33
+  0   ACTION ZIL    25 ! 12/3/2026 07:17:49
+  0   CLOCK  ZAP    1 ! 12/3/2026 12:31:24
+  0   CLOCK  ZIL    1 ! 12/3/2026 07:17:49
+  0   CRUFTY 1      1 ! 12/3/2026 07:17:49
+  0   CRUFTY ZIL    1 ! 12/3/2026 07:17:49
+  0   DEMONS ZAP    1 ! 12/3/2026 12:31:28
+  0   DEMONS ZIL    1 ! 12/3/2026 07:17:49
+  0   DUNGEO ZAP    1 ! 12/3/2026 12:31:21
+  0   DUNGEO ZIL    15 ! 12/3/2026 07:17:49
+  0   GETSTR 1      1 ! 12/3/2026 07:17:49
+  0   GETSTR MUD    1 ! 12/3/2026 07:17:49
+  0   MACROS ZAP    1 ! 12/3/2026 12:31:24
+  0   MACROS ZIL    1 ! 12/3/2026 07:17:49
+  0   MAIN   ZAP    1 ! 12/3/2026 12:31:24
+  0   MAIN   ZIL    1 ! 12/3/2026 07:17:49
+  0   PARSER ZAP    5 ! 12/3/2026 12:31:25
+  0   PARSER ZIL    6 ! 12/3/2026 07:17:49
+  0   RZAP   MUD    1 ! 12/3/2026 07:17:49
+  0   RZILCH MUD    1 ! 12/3/2026 07:17:49
+  0   RZIP   MUD    1 ! 12/3/2026 07:18:02
+  0   SYNTAX ZAP    1 ! 12/3/2026 12:31:23
+  0   SYNTAX ZIL    3 ! 12/3/2026 07:17:49
+  0   VERBS  ZAP    9 ! 12/3/2026 12:31:28
+  0   VERBS  ZIL    10 ! 12/3/2026 07:17:49
+  0   ZAP    MUD    7 ! 12/3/2026 07:17:49
+  0   ZILCH  MUD    15 ! 12/3/2026 07:17:49
+  0   ZILCH  NBIN   25 ! 12/3/2026 12:30:28
+  0   ZILCH  RECORD 2 ! 12/3/2026 12:23:13
+  0   ZIP    MUD    6 ! 12/3/2026 07:17:49
+  0   ZOPS   MUD    1 ! 12/3/2026 07:17:49
+  0   ZORK2  ZAP    1 ! 12/3/2026 12:31:21
+  0   ZORK2  ZIL    1 ! 12/3/2026 07:17:49
+  0   ZORK2D ZAP    38 ! 12/3/2026 12:31:43
+  0   ZORK2S ZAP    8 ! 12/3/2026 12:31:47
+  0   ZSTR   MUD    1 ! 12/3/2026 07:17:49
+*:logout
+
+DB ITS 1652  Console 11 Free. 12:32:00

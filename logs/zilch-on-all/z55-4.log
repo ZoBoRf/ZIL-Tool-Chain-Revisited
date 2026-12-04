@@ -1,0 +1,74 @@
+Trying 192.168.1.100...
+Connected to 192.168.1.100.
+Escape character is '^]'.
+DB-ITS
+It's a lovely day to be a turist!
+
+DB ITS.1652. DDT.1549.
+TTY 11
+You're all alone, Fair share = 8%
+Welcome to ITS!
+
+For brief information, type ?
+For a list of colon commands, type :? and press Enter.
+For the full info system, type :INFO and Enter.
+
+Happy hacking!
+:login z55
+
+To see system messages, do ":MSGS<CR>"
+:mud55
+MUDDLE 55 IN OPERATION.
+LISTENING-AT-LEVEL 1 PROCESS 1
+<FLOAD "RZAP MUD">$
+/ZOPS /ZAP /ZSTR ZAP pass #1 completed in 129 seconds.
+ZAP pass #2 completed in 181 seconds.
+94348 bytes used.
+72 instructions assembled per second./SORTX 
+
+:KILL 
+*:listf
+
+DB   Z55   
+FREE BLOCKS #0=5252 
+  0   ACTION 1      21 ! 12/3/2026 12:31:33
+  0   ACTION ZIL    25 ! 12/3/2026 07:17:49
+  0   CLOCK  ZIL    1 ! 12/3/2026 07:17:49
+  0   CLOCK. 1      1 ! 12/3/2026 12:31:24
+  0   CRUFTY 1      1 ! 12/3/2026 07:17:49
+  0   CRUFTY ZIL    1 ! 12/3/2026 07:17:49
+  0   DEMONS 1      1 ! 12/3/2026 12:31:28
+  0   DEMONS ZIL    1 ! 12/3/2026 07:17:49
+  0   DUNGEO 1      1 ! 12/3/2026 12:31:21
+  0   DUNGEO ZIL    15 ! 12/3/2026 07:17:49
+  0   GETSTR 1      1 ! 12/3/2026 07:17:49
+  0   GETSTR MUD    1 ! 12/3/2026 07:17:49
+  0   MACROS 1      1 ! 12/3/2026 12:31:24
+  0   MACROS ZIL    1 ! 12/3/2026 07:17:49
+  0   MAIN   ZIL    1 ! 12/3/2026 07:17:49
+  0   MAIN.Z 1      1 ! 12/3/2026 12:31:24
+  0   PARSER 1      5 ! 12/3/2026 12:31:25
+  0   PARSER ZIL    6 ! 12/3/2026 07:17:49
+  0   RZAP   MUD    1 ! 12/3/2026 07:17:49
+  0   RZILCH MUD    1 ! 12/3/2026 07:17:49
+  0   RZIP   MUD    1 ! 12/3/2026 07:18:02
+  0   SYNTAX 1      1 ! 12/3/2026 12:31:23
+  0   SYNTAX ZIL    3 ! 12/3/2026 07:17:49
+  0   VERBS  ZIL    10 ! 12/3/2026 07:17:49
+  0   VERBS. 1      9 ! 12/3/2026 12:31:28
+  0   Z2.ZAP 1      1 ! 12/3/2026 12:31:21
+  0   Z2.ZIP 1      24 ! 12/3/2026 12:38:28
+  0   Z2.ZSY 1      3 ! 12/3/2026 12:38:30
+  0   ZAP    MUD    7 ! 12/3/2026 07:17:49
+  0   ZILCH  MUD    15 ! 12/3/2026 07:17:49
+  0   ZILCH  NBIN   25 ! 12/3/2026 12:30:28
+  0   ZILCH  RECORD 2 ! 12/3/2026 12:23:13
+  0   ZIP    MUD    6 ! 12/3/2026 07:17:49
+  0   ZOPS   MUD    1 ! 12/3/2026 07:17:49
+  0   ZORK2  ZIL    1 ! 12/3/2026 07:17:49
+  0   ZORK2D 1      38 ! 12/3/2026 12:31:43
+  0   ZORK2S 1      8 ! 12/3/2026 12:31:47
+  0   ZSTR   MUD    1 ! 12/3/2026 07:17:49
+*:logout
+
+DB ITS 1652  Console 11 Free. 12:38:35

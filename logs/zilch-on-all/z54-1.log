@@ -1,0 +1,63 @@
+Trying 192.168.1.100...
+Connected to 192.168.1.100.
+Escape character is '^]'.
+DB-ITS
+It's a lovely day to be a turist!
+
+DB ITS.1652. DDT.1549.
+TTY 11
+You're all alone, Fair share = 7%
+Welcome to ITS!
+
+For brief information, type ?
+For a list of colon commands, type :? and press Enter.
+For the full info system, type :INFO and Enter.
+
+Happy hacking!
+:login z54
+DB: Z54; Z54 MAIL - NON-EXISTENT DIRECTORY
+:dump
+DUMP  .449   
+
+_rewind
+
+_load crdir
+FILE=Z54;* *
+FILE=
+
+TAPE NO      1 CREATION DATE  261203
+ E-O-T 
+_quit
+
+:KILL 
+*:listf z54;
+
+DB   Z54   
+FREE BLOCKS #0=4995 
+  0   ACTION ZIL    25 ! 12/3/2026 07:17:49
+  0   CLOCK  ZIL    1 ! 12/3/2026 07:17:49
+  0   CRUFTY 1      1 ! 12/3/2026 07:17:49
+  0   CRUFTY ZIL    1 ! 12/3/2026 07:17:49
+  0   DEMONS ZIL    1 ! 12/3/2026 07:17:49
+  0   DUNGEO ZIL    15 ! 12/3/2026 07:17:49
+  0   GETSTR 1      1 ! 12/3/2026 07:17:49
+  0   GETSTR MUD    1 ! 12/3/2026 07:17:49
+  0   ITSPKG URS234 4 ! 12/3/2026 07:17:49
+  0   MACROS ZIL    1 ! 12/3/2026 07:17:49
+  0   MAIN   ZIL    1 ! 12/3/2026 07:17:49
+  0   PARSER ZIL    6 ! 12/3/2026 07:17:49
+  0   RZAP   MUD    1 ! 12/3/2026 07:17:58
+  0   RZILCH MUD    1 ! 12/3/2026 07:17:49
+  0   RZIP   MUD    1 ! 12/3/2026 07:17:58
+  0   SORT   MUD    1 ! 12/3/2026 07:17:49
+  0   SYNTAX ZIL    3 ! 12/3/2026 07:17:49
+  0   VERBS  ZIL    10 ! 12/3/2026 07:17:49
+  0   ZAP    MUD    7 ! 12/3/2026 07:17:49
+  0   ZILCH  MUD    15 ! 12/3/2026 07:17:49
+  0   ZIP    MUD    6 ! 12/3/2026 07:17:49
+  0   ZOPS   MUD    1 ! 12/3/2026 07:17:49
+  0   ZORK2  ZIL    1 ! 12/3/2026 07:17:49
+  0   ZSTR   MUD    1 ! 12/3/2026 07:17:49
+*:logout
+
+DB ITS 1652  Console 11 Free. 13:31:32

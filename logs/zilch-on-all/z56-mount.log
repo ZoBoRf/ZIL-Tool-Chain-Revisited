@@ -1,0 +1,6 @@
+devunmount mta0
+No tape mounted.
+
+devmount mta0 /its/data/zil56.tape
+Mount succeeded.
+

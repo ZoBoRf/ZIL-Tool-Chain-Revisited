@@ -1,0 +1,51 @@
+From b4c513fbeef0eba5e79a33ebc7891727d1a3c000 Mon Sep 17 00:00:00 2001
+From: Hamster <ed.zoBoRf@fRoBoz.de>
+Date: Wed, 2 Dec 2026 15:54:40 +0100
+Subject: [PATCH 2/3] Muddle: document GC-DUMP and GC-READ.
+
+Example of dumping and reading back an object, and a note on the .MPVA
+difference between the KA10 and the KL10/KS10 that GC-DUMP depends on.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ doc/muddle.md | 24 ++++++++++++++++++++++++
+ 1 file changed, 24 insertions(+)
+
+diff --git a/doc/muddle.md b/doc/muddle.md
+index 157a64d..1b4e2ef 100644
+--- a/doc/muddle.md
++++ b/doc/muddle.md
+@@ -119,6 +119,30 @@ Type Sname of Save File: HELLO
+ 
+ This will produce an executable file called TS HELLO.
+ 
++### Binary Data: GC-DUMP and GC-READ
++
++`GC-DUMP` writes a Muddle object in binary form to a channel opened
++for `"PRINTB"`, and `GC-READ` reads it back from a `"READB"` channel.
++Infocom's ZAP assembler writes its story files this way, and ZIP uses
++both for SAVE and RESTORE.
++
++```
++:mdl
++MUDDLE 56 IN OPERATION.
++LISTENING-AT-LEVEL 1 PROCESS 1
++<PROG ((C <OPEN "PRINTB" "DATA GCDUMP">)) <GC-DUMP [1 "two" (3 4.5) ![6 7!]] .C> <CLOSE .C> T>$
++T
++<PROG ((C <OPEN "READB" "DATA GCDUMP">) X) <SET X <GC-READ .C>> <CLOSE .C> .X>$
++[1 "two" (3 4.5) ![6 7!]]
++```
++
++While dumping, Muddle makes its pages read-only and copies a page when
++it is written to.  It gets the page from the `.MPVA` user variable,
++which holds the page boundary on a KA10, but the exact faulting address
++on a KL10 or KS10.  Muddle 54 and 56 round it down to the page.
++`:mud55` exists only as a binary and lacks that rounding: on a KL10 or
++KS10 its `GC-DUMP` crashes or writes wrong data.
++
+ ### More Information
+ 
+ For more information, see these documents:
+-- 
+2.47.3
+

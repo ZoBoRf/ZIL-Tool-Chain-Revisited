@@ -1,0 +1,71 @@
+Trying 192.168.1.100...
+Connected to 192.168.1.100.
+Escape character is '^]'.
+DB-ITS
+It's a lovely day to be a turist!
+
+DB ITS.1652. DDT.1549.
+TTY 11
+You're all alone, Fair share = 5%
+Welcome to ITS!
+
+For brief information, type ?
+For a list of colon commands, type :? and press Enter.
+For the full info system, type :INFO and Enter.
+
+Happy hacking!
+:login z55
+
+To see system messages, do ":MSGS<CR>"
+:pcomp
+You have about 8 cpu minutes to do your thing.
+MUDDLE COMPILER NOW READY.
+T
+<FILE-COMPILE "ZILCH MUD">$
+Input from DSK:Z55;ZILCH MUD
+Output to DSK:Z55;ZILCH NBIN
+Bounds checking on.
+Default declaration is UNSPECIAL.
+Output in fast mode.
+Temporary output going to:  _ZILCH >
+Running disowned, with record on DSK:Z55;ZILCH RECORD
+Toodle-oo.
+:PROCED
+*
+Job PCOMP wants the TTY
+:job pcomp
+DTTY; 716064>>.CALL 716712 (IOT)   
+*:continue
+"So you re-owned me, eh?  I'm done anyway."
+716157)   XCT 35(2)   :kill
+*:listf
+
+DB   Z55   
+FREE BLOCKS #0=5367 
+  0   ACTION ZIL    25 ! 12/3/2026 07:17:49
+  0   CLOCK  ZIL    1 ! 12/3/2026 07:17:49
+  0   CRUFTY 1      1 ! 12/3/2026 07:17:49
+  0   CRUFTY ZIL    1 ! 12/3/2026 07:17:49
+  0   DEMONS ZIL    1 ! 12/3/2026 07:17:49
+  0   DUNGEO ZIL    15 ! 12/3/2026 07:17:49
+  0   GETSTR 1      1 ! 12/3/2026 07:17:49
+  0   GETSTR MUD    1 ! 12/3/2026 07:17:49
+  0   MACROS ZIL    1 ! 12/3/2026 07:17:49
+  0   MAIN   ZIL    1 ! 12/3/2026 07:17:49
+  0   PARSER ZIL    6 ! 12/3/2026 07:17:49
+  0   RZAP   MUD    1 ! 12/3/2026 07:17:49
+  0   RZILCH MUD    1 ! 12/3/2026 07:17:49
+  0   RZIP   MUD    1 ! 12/3/2026 07:18:02
+  0   SYNTAX ZIL    3 ! 12/3/2026 07:17:49
+  0   VERBS  ZIL    10 ! 12/3/2026 07:17:49
+  0   ZAP    MUD    7 ! 12/3/2026 07:17:49
+  0   ZILCH  MUD    15 ! 12/3/2026 07:17:49
+  0   ZILCH  NBIN   25 ! 12/3/2026 12:30:28
+  0   ZILCH  RECORD 2 ! 12/3/2026 12:23:13
+  0   ZIP    MUD    6 ! 12/3/2026 07:17:49
+  0   ZOPS   MUD    1 ! 12/3/2026 07:17:49
+  0   ZORK2  ZIL    1 ! 12/3/2026 07:17:49
+  0   ZSTR   MUD    1 ! 12/3/2026 07:17:49
+*:logout
+
+DB ITS 1652  Console 11 Free. 12:30:50
