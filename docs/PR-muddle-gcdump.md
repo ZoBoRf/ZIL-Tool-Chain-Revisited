@@ -13,7 +13,8 @@ The fix is one instruction in `GCPWRT` (INTERR):
 - **Muddle 54 and 56:** in the source, `src/muds54/interr.349` and
   `src/mudsys/interr.420`. It is written so that no code moves.
 - **Muddle 55:** binary only, so `build/muddle.tcl` applies the same
-  three words to `MUDSAV; TS MUD55` with DDT.
+  three words to `MUDSAV; TS MUD55` with DDT, then makes the page
+  pure again (see [Review](#review-keep-the-page-pure)).
 
 With the fix, on KLH10:
 
@@ -189,13 +190,19 @@ for instruction the same as Muddle 54's, including the dead
 
 ```tcl
 purify mud55 "mudsav; ts mud55" {
-    respond "*" "gcpwrt+7/"
-    respond "TSAVA" "SOS TSINTR\n"
-    respond "GCPWRT+10/" ".SUSET CLUNQ+76\n"
-    respond "GCPWRT+11/" "ANDCMI 1,1777\r"
-    respond "\n" ":pdump mudsav; ts mud55\r"
+    respond "*" "gcpwrt+11/"
+    respond "CLUNQ+76" "trz a,1777^"
+    respond "TSINTR" "\0332q^"
+    respond "TSAVA" "\0332q\r"
+    respond "\n" ":corblk pure .\r"
+    respond "*" ":pdump mudsav; ts mud55\r"
 }
 ```
+
+This is the version after review. The first version, which the tests
+below were first run with, typed the three instructions in from
+`GCPWRT+7` downwards (`SOS TSINTR`, `.SUSET CLUNQ+76`,
+`ANDCMI 1,1777`) and had no `:corblk`.
 
 This runs before the `SYS1; TS MUD55` link, so the later `:mud55` steps
 in `muddle.tcl` already use the patched interpreter. `PCOMP`, `ASSEM`,
@@ -223,6 +230,69 @@ Tested on our ITS by sending exactly these keystrokes against
 Afterwards I restored the original `MUDSAV; TS MUD55` on the test
 system.
 
+## Review: keep the page pure
+
+Lars Brinkhoff reviewed the Muddle 55 patch: *"Modifying this page in
+DDT makes it unpure, so needs a `:corblk pure .` to make it pure again
+before pdumping. Also, to copy two instructions up, one can use the
+`$Q` command of DDT and modify upwards."* Both points are in the fourth
+commit, `Muddle 55: keep the patched GCPWRT page pure.`
+
+**Why purity matters.** ITS divides a job's memory into pages of 2000
+(octal) words. A *pure* page is read-only and shared by every job that
+runs the same program; an *impure* page is a private, writable copy.
+Code belongs in pure pages. When DDT deposits into a pure page, ITS
+first gives the job a private copy and DDT prints `UNPURE`. `:PDUMP`
+records each page's status in the file's page map, so without
+`:corblk pure .` the patched page of the interpreter was saved as
+impure. Every Muddle 55 job then got its own copy of that page, the
+interpreter code on it was writable, and the file was no longer the
+original plus three words. Muddle also reads the page map of its own
+TS file.
+
+**How the new patch works.** In DDT, `addr/` opens a word and shows it,
+Return stores what you typed and closes the word, `^` stores it and
+opens the word *above*, and `$Q` / `$2Q` are the last and the
+second-to-last value DDT showed. So:
+
+| Step | DDT shows | Typed | Result |
+|---|---|---|---|
+| `gcpwrt+11/` | `.SUSET CLUNQ+76` | `trz a,1777^` | +11 = `TRZ A,1777`, opens +10 |
+| | `SOS TSINTR` | `$2q^` | +10 = the old +11 (`.SUSET`), opens +7 |
+| | `MOVE A,TSAVA` | `$2q` Return | +7 = the old +10 (`SOS TSINTR`) |
+| | | `:corblk pure .` | the page of `.` (GCPWRT+7) is pure again |
+
+The moved instructions are copied bit for bit instead of typed in again,
+so they no longer depend on how DDT prints the literal `[.RMPVA,,A]`
+(`CLUNQ+76`). `TRZ A,1777` and `ANDCMI A,1777` both clear the low ten
+bits of A.
+
+**Tests on KLH10 (KS10)**, with the original binary from
+`bin/mudsav/ts.mud55`:
+
+- **Code:** `GCPWRT` is at 713160, and the patched words 713167–713171
+  are all on page 345, so one `:corblk` is enough. The first deposit
+  prints `UNPURE`; afterwards +6 to +13 read `MOVEM A,TSINT`,
+  `SOS TSINTR`, `.SUSET CLUNQ+76`, `TRZ A,1777`, `CAML A,RPURBT`,
+  `CAIL A,HIBOT`.
+- **Purity (`:cortyp gcpwrt` after `:load`):**
+
+  | Binary | Page 345 |
+  |---|---|
+  | original | Pure |
+  | first version of the patch | **Impure** |
+  | reviewed version | Pure |
+
+- **GC-DUMP/GC-READ** of `[1 "two" (3 4.5) ![6 7!] <ISTRING 20000 !\A>
+  <IUVECTOR 5000 17> <IVECTOR 3000 "x">]` through a file, then `=?`:
+  original `#FALSE ()` (and a hang on the first try); both patched
+  versions `T`.
+- **Zork II** with the reviewed binary installed as `MUDSAV; TS MUD55`:
+  `:pcomp` of ZILCH, ZILCH, ZAP (94348 bytes, real `GC-DUMP`) and ZIP
+  with `$verify` ("Game correct."), SAVE in one session and RESTORE in a
+  new one. `Z2 ZIP`, `Z2 ZSYM`, `ZILCH NBIN` and all ZAP files are
+  byte-identical to the run with the first version.
+
 ## Files
 
 - `src/muds54/interr.349`, `src/mudsys/interr.420`: the fix. The change
@@ -230,7 +300,7 @@ system.
   `interr.350` and `interr.421` if you prefer, as CONTRIBUTING.md asks
   for major changes.
 - `build/muddle.tcl`: the DDT patch of `MUDSAV; TS MUD55` (separate
-  commit).
+  commit, and a fourth one after review).
 - `doc/muddle.md`: a short GC-DUMP/GC-READ example and a note on the
   `.MPVA` difference.
 

@@ -1,7 +1,7 @@
 From babc2c987241b6c6b7240269e8b4684b479e821d Mon Sep 17 00:00:00 2001
 From: Hamster <ed.zoBoRf@fRoBoz.de>
 Date: Wed, 2 Dec 2026 16:14:59 +0100
-Subject: [PATCH 3/3] Muddle 55: apply the GCPWRT .MPVA fix by a DDT patch.
+Subject: [PATCH 3/4] Muddle 55: apply the GCPWRT .MPVA fix by a DDT patch.
 
 Muddle 55 (MUDSAV; TS MUD55) exists only as a binary, and has the same
 GCPWRT code as Muddle 54 and 56, so GC-DUMP/PURIFY fail on KL10/KS10

@@ -276,6 +276,17 @@ The fix is one instruction, in place of a dead one, so no code moves:
   `MUDSAV; TS MUD55` with DDT, by symbol (`GCPWRT+7` to `GCPWRT+11`).
   `:pcomp` and the other 55SAVE files run on this interpreter and get
   the fix too.
+- **Review of the Muddle 55 patch:** Lars Brinkhoff pointed out that a
+  DDT deposit makes the page it is in impure, and `:pdump` saved it
+  that way. The interpreter's code is meant to be pure: read-only and
+  shared by every job that runs it. The patch now makes the page pure
+  again with `:corblk pure .` before `:pdump`. It also no longer types
+  the moved instructions in again: it starts at `GCPWRT+11`, puts in
+  `TRZ A,1777`, and copies the two instructions above it one word up
+  with DDT's `$2Q` while going up with `^`. Tested on KLH10:
+  `:cortyp gcpwrt` shows page 345 pure (the first version left it
+  impure), and the Zork II chain gives a byte-identical story file.
+  Details in [docs/PR-muddle-gcdump.md](docs/PR-muddle-gcdump.md#review-keep-the-page-pure).
 - **On a KA10 it changes nothing:** `.MPVA` is page-aligned there.
 
 The full analysis, the tests (binary comparison of the rebuilt Muddles,
@@ -283,12 +294,13 @@ round trips of every object type, the whole Zork II chain) and the PR
 text: **[docs/PR-muddle-gcdump.md](docs/PR-muddle-gcdump.md)**.
 
 - **Pull request to PDP-10/its:** [PDP-10/its#2406](https://github.com/PDP-10/its/pull/2406)
-- **Branch:** `muddle-gcdump-mpva`, three commits on PDP-10/its master
+- **Branch:** `muddle-gcdump-mpva`, four commits on PDP-10/its master
   f2d00b8.
 - **The commits as patch files:** [patches/its/](patches/its/)
   1. `Muddle 54/56: round .MPVA to a page in GC-DUMP/PURIFY copy-on-write.`
   2. `Muddle: document GC-DUMP and GC-READ.` (an example in `doc/muddle.md`)
   3. `Muddle 55: apply the GCPWRT .MPVA fix by a DDT patch.`
+  4. `Muddle 55: keep the patched GCPWRT page pure.` (after review)
 
 This also answers the question from the 2022 ToDo list, which pointed to
 [PDP-10/its#1957](https://github.com/PDP-10/its/issues/1957).
@@ -296,7 +308,7 @@ This also answers the question from the 2022 ToDo list, which pointed to
 ## 5. Setup: "ITS-New" (ITS with the patches)
 
 "ITS-New" is a native (non-Docker) ITS on Linux: KLH10 (KS10) built from
-PDP-10/its with the three patches, in `~/itsnew`. Everything from here on
+PDP-10/its with the four patches, in `~/itsnew`. Everything from here on
 was done on it.
 
 ### 5.1 Build
@@ -556,7 +568,7 @@ read-only window on it.
 | [docs/WALKTHROUGH-Zork2-MDL55-LOG.md](docs/WALKTHROUGH-Zork2-MDL55-LOG.md) | The complete terminal output of that session |
 | [docs/USING-ITS.md](docs/USING-ITS.md) | References for ITS and DDT, the login file, `st` with cursor keys for Emacs |
 | [docs/TOOLCHAIN-Docker.md](docs/TOOLCHAIN-Docker.md) | The first attempt: automated chain in Docker, all tests of the GC-DUMP hunt |
-| [patches/its/](patches/its/) | The three commits for PDP-10/its (`git am`) |
+| [patches/its/](patches/its/) | The four commits for PDP-10/its (`git am`) |
 | [config/dskdmp.ini](config/dskdmp.ini) | KLH10 configuration of ITS-New (tun networking, Chaosnet) |
 | [config/rob.login](config/rob.login) | The author's ITS login file (`ROB; ROB LOGIN`) |
 | [config/st-cursor-keys.diff](config/st-cursor-keys.diff) | `st` 0.8.2: cursor keys send `^P ^N ^B ^F` for ITS Emacs |

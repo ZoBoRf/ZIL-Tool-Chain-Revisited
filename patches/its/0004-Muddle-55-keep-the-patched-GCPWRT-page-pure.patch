@@ -1,0 +1,61 @@
+From c026b322057818db7a3bc347cc182754ec9d551e Mon Sep 17 00:00:00 2001
+From: Roman Bartke <ed.zoBoRf@fRoBoz.de>
+Date: Sat, 5 Dec 2026 16:39:27 +0100
+Subject: [PATCH 4/4] Muddle 55: keep the patched GCPWRT page pure.
+
+As pointed out in review by Lars Brinkhoff: depositing into MUDSAV;
+TS MUD55 in DDT unpures the page that holds GCPWRT (DDT prints UNPURE),
+and :PDUMP then saved that page as impure.  The interpreter's code is
+meant to be pure (shared and read-only), and Muddle itself reads the
+page map of its TS file.  Make the page pure again with :CORBLK PURE .
+before dumping.
+
+Also follow his way of moving the two instructions: open GCPWRT+11,
+put in TRZ A,1777, then go up with ^ and copy the old contents with
+$2Q, instead of typing SOS TSINTR and .SUSET CLUNQ+76 in again.  The
+instructions are copied bit for bit and no longer depend on how DDT
+prints the literal's address.
+
+Checked on a KS10 (KLH10): :CORTYP shows page 345 (GCPWRT) impure in
+the old result and pure in the new one; GC-DUMP and GC-READ of a large
+object round-trip correctly (the unpatched binary reads back wrong
+data); Zork II built with ZILCH, ZAP and ZIP on this Muddle 55 gives a
+byte-identical story file, $VERIFY passes, and SAVE/RESTORE work.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+---
+ build/muddle.tcl | 17 ++++++++++-------
+ 1 file changed, 10 insertions(+), 7 deletions(-)
+
+diff --git a/build/muddle.tcl b/build/muddle.tcl
+index 40db494..bf496d3 100644
+--- a/build/muddle.tcl
++++ b/build/muddle.tcl
+@@ -47,14 +47,17 @@ midas "sys3; ts pick" "sysen2; pick"
+ 
+ # Muddle 55 exists only as a binary.  Fix GC-DUMP/PURIFY on KL10/KS10 the
+ # same way as in the Muddle 54 and 56 sources (INTERR, GCPWRT): round the
+-# .MPVA address down to its page.  The dead MOVE A,TSAVA makes room, so
+-# nothing moves.  On a KA10 the ANDCMI changes nothing.
++# .MPVA address down to its page.  The dead MOVE A,TSAVA makes room: the
++# SOS and .SUSET move up one word each, copied with $2Q while going up with
++# ^, so nothing else moves.  On a KA10 the TRZ changes nothing.  The patch
++# unpures the page, so make it pure again before dumping.
+ purify mud55 "mudsav; ts mud55" {
+-    respond "*" "gcpwrt+7/"
+-    respond "TSAVA" "SOS TSINTR\n"
+-    respond "GCPWRT+10/" ".SUSET CLUNQ+76\n"
+-    respond "GCPWRT+11/" "ANDCMI 1,1777\r"
+-    respond "\n" ":pdump mudsav; ts mud55\r"
++    respond "*" "gcpwrt+11/"
++    respond "CLUNQ+76" "trz a,1777^"
++    respond "TSINTR" "\0332q^"
++    respond "TSAVA" "\0332q\r"
++    respond "\n" ":corblk pure .\r"
++    respond "*" ":pdump mudsav; ts mud55\r"
+ }
+ 
+ make_link "sys1;ts mud55" "mudsav;ts mud55"
+-- 
+2.47.3
+

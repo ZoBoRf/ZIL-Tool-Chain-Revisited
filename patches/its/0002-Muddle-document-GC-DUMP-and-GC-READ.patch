@@ -1,7 +1,7 @@
 From b4c513fbeef0eba5e79a33ebc7891727d1a3c000 Mon Sep 17 00:00:00 2001
 From: Hamster <ed.zoBoRf@fRoBoz.de>
 Date: Wed, 2 Dec 2026 15:54:40 +0100
-Subject: [PATCH 2/3] Muddle: document GC-DUMP and GC-READ.
+Subject: [PATCH 2/4] Muddle: document GC-DUMP and GC-READ.
 
 Example of dumping and reading back an object, and a note on the .MPVA
 difference between the KA10 and the KL10/KS10 that GC-DUMP depends on.
