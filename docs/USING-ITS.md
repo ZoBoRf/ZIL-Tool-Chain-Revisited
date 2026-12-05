@@ -117,5 +117,7 @@ exactly those characters. The change is in `config.h`
 Outside Emacs the keys keep these meanings: Right at the DDT prompt is
 `^F`, a directory listing.
 
-The author's `st` with these extensions will also be published on
-GitHub: *(link follows)*.
+The author's `st` with these extensions is published on GitHub:
+[ZoBoRf/st, branch `master-rob`](https://github.com/ZoBoRf/st/tree/master-rob).
+It is current upstream `st` (0.9.3) with this `config.h` and the
+launcher scripts `go.sh` and `goshell.sh`.
